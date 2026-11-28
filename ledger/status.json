@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4785
   },
-  "last_bar_time": "2026-11-29 01:05:00",
-  "last_price": 80900000,
+  "last_bar_time": "2026-11-29 01:10:00",
+  "last_price": 80866000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-11-29 01:10:25",
+  "updated_at": "2026-11-29 01:15:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -114,16 +114,16 @@
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80900000,
-    "ETH": 2242000,
-    "SOL": 95950.0,
+    "BTC": 80866000,
+    "ETH": 2241000,
+    "SOL": 95900.0,
     "XRP": 1279.0
   },
   "last_bar_times": {
-    "BTC": "2026-11-29 01:05:00",
-    "ETH": "2026-11-29 01:05:00",
-    "SOL": "2026-11-29 01:05:00",
-    "XRP": "2026-11-29 01:05:00"
+    "BTC": "2026-11-29 01:10:00",
+    "ETH": "2026-11-29 01:10:00",
+    "SOL": "2026-11-29 01:10:00",
+    "XRP": "2026-11-29 01:10:00"
   },
   "independent_clusters": 18,
   "stop_decomp": {
@@ -153,10 +153,10 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-11-28 19:55:21",
-    "last_success_breaking": "2026-11-29 00:45:20",
+    "last_success_breaking": "2026-11-29 01:15:20",
     "upcoming": [],
     "last_attempt_schedule": "2026-11-28 19:55:21",
-    "last_attempt_breaking": "2026-11-29 00:45:20",
+    "last_attempt_breaking": "2026-11-29 01:15:20",
     "schedule_items_last": 6,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -179,21 +179,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-11-29 00:45:20",
+        "last_success": "2026-11-29 01:15:20",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-11-29 00:45:20",
+        "last_success": "2026-11-29 01:15:20",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-11-29 00:45:20",
+        "last_success": "2026-11-29 01:15:20",
         "count": 20,
         "error": null,
         "optional": false
@@ -208,7 +208,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-11-29 00:45:20",
+      "last_success": "2026-11-29 01:15:20",
       "error": null
     },
     "extractor": {
