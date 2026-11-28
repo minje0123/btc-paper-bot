@@ -29,12 +29,12 @@
   "pending_entry": null,
   "pending_close": null,
   "today": {
-    "date": "2026-11-28",
-    "realized_pnl": -26947,
-    "consecutive_losses": 2,
+    "date": "2026-11-29",
+    "realized_pnl": 0,
+    "consecutive_losses": 0,
     "no_new_entries": false,
     "reason": null,
-    "start_equity": 983928,
+    "start_equity": 956981,
     "target_pct": 0.0,
     "target_amount": null,
     "target_reached": false,
@@ -42,16 +42,16 @@
     "max_consec": 1000,
     "loss_limit_on": false,
     "loss_limit_amount": null,
-    "first_trade_result": "손실",
+    "first_trade_result": null,
     "next_size_factor": 1.0,
     "next_size_mode": "보통",
     "next_risk_won": 4785
   },
-  "last_bar_time": "2026-11-28 23:55:00",
-  "last_price": 80667000,
+  "last_bar_time": "2026-11-29 00:00:00",
+  "last_price": 80715000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-11-29 00:00:25",
+  "updated_at": "2026-11-29 00:05:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80667000,
+    "BTC": 80715000,
     "ETH": 2241000,
-    "SOL": 96000.0,
-    "XRP": 1280.0
+    "SOL": 95950.0,
+    "XRP": 1279.0
   },
   "last_bar_times": {
-    "BTC": "2026-11-28 23:55:00",
-    "ETH": "2026-11-28 23:55:00",
-    "SOL": "2026-11-28 23:55:00",
-    "XRP": "2026-11-28 23:55:00"
+    "BTC": "2026-11-29 00:00:00",
+    "ETH": "2026-11-29 00:00:00",
+    "SOL": "2026-11-29 00:00:00",
+    "XRP": "2026-11-29 00:00:00"
   },
   "independent_clusters": 18,
   "stop_decomp": {

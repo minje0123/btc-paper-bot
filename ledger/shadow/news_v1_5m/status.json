@@ -41,10 +41,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-28 23:55:00",
+      "last_bar_time": "2026-11-29 00:00:00",
       "today": {
-        "date": "2026-11-28",
-        "realized_pnl": -3771,
+        "date": "2026-11-29",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -65,10 +65,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-28 23:55:00",
+      "last_bar_time": "2026-11-29 00:00:00",
       "today": {
-        "date": "2026-11-28",
-        "realized_pnl": -7839,
+        "date": "2026-11-29",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -89,10 +89,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-28 23:55:00",
+      "last_bar_time": "2026-11-29 00:00:00",
       "today": {
-        "date": "2026-11-28",
-        "realized_pnl": -8118,
+        "date": "2026-11-29",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -113,16 +113,16 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-28 23:55:00",
+      "last_bar_time": "2026-11-29 00:00:00",
       "today": {
-        "date": "2026-11-28",
-        "realized_pnl": -4987,
+        "date": "2026-11-29",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-11-29 00:00:27",
+  "updated_at": "2026-11-29 00:05:27",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 168,
