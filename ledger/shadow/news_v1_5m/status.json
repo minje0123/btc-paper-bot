@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 20:10:00",
+      "last_bar_time": "2026-11-29 20:15:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5941,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 20:10:00",
+      "last_bar_time": "2026-11-29 20:15:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -6164,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 20:10:00",
+      "last_bar_time": "2026-11-29 20:15:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -9103,
@@ -113,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 20:10:00",
+      "last_bar_time": "2026-11-29 20:15:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5677,
@@ -122,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29 20:15:33",
+  "updated_at": "2026-11-29 20:20:41",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 171,
@@ -152,14 +152,14 @@
     "extractor": {
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
-      "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "last_error": "TimeoutError: The read operation timed out",
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-11-28 23:20:20",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "decided_at": "2026-11-29 20:20:20",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
@@ -170,6 +170,21 @@
     },
     "holds_active": 0,
     "recent": [
+      {
+        "decided_at": "2026-11-29 20:20:20",
+        "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "legacy": "추가 안 됨 (규칙 해당 없음)",
+        "decision": "EXTRACTOR_FAILED",
+        "rows": "",
+        "targets": "",
+        "window": "",
+        "evidence": "",
+        "rules_version": "news_rules_v1.0",
+        "diff": "둘 다 차단 없음",
+        "event_type": "",
+        "confirmation": ""
+      },
       {
         "decided_at": "2026-11-28 23:20:20",
         "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
@@ -294,21 +309,6 @@
         "decided_at": "2026-11-27 03:50:21",
         "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
         "url": "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information",
-        "legacy": "추가 안 됨 (규칙 해당 없음)",
-        "decision": "NOT_EXTRACTED",
-        "rows": "",
-        "targets": "",
-        "window": "",
-        "evidence": "",
-        "rules_version": "news_rules_v1.0",
-        "diff": "둘 다 차단 없음",
-        "event_type": "",
-        "confirmation": ""
-      },
-      {
-        "decided_at": "2026-11-27 02:50:21",
-        "title": "Standard Chartered’s Zodia Custody suffers data breach: Report",
-        "url": "https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "legacy": "추가 안 됨 (규칙 해당 없음)",
         "decision": "NOT_EXTRACTED",
         "rows": "",
