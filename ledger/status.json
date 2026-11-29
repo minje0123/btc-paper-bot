@@ -50,8 +50,8 @@
   "last_bar_time": "2026-11-29 20:05:00",
   "last_price": 79770000,
   "data_source": "upbit",
-  "data_source_this_run": "upbit",
-  "updated_at": "2026-11-29 20:10:26",
+  "data_source_this_run": null,
+  "updated_at": "2026-11-29 20:10:56",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,10 +106,10 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-11-29 14:30:34",
-    "last_success_breaking": "2026-11-29 19:40:21",
+    "last_success_breaking": "2026-11-29 20:10:40",
     "upcoming": [],
     "last_attempt_schedule": "2026-11-29 14:30:34",
-    "last_attempt_breaking": "2026-11-29 19:40:21",
+    "last_attempt_breaking": "2026-11-29 20:10:40",
     "schedule_items_last": 6,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -132,21 +132,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-11-29 19:40:21",
+        "last_success": "2026-11-29 20:10:40",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-11-29 19:40:21",
+        "last_success": "2026-11-29 20:10:40",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-11-29 19:40:21",
+        "last_success": "2026-11-29 20:10:40",
         "count": 20,
         "error": null,
         "optional": false
@@ -161,14 +161,14 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-11-29 19:40:21",
+      "last_success": "2026-11-29 20:10:40",
       "error": null
     },
     "extractor": {
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
-      "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 0,
+      "last_error": "TimeoutError: The read operation timed out",
+      "queue": 1,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
