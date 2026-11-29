@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:25:00",
+      "last_bar_time": "2026-11-29 21:30:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5997,
@@ -53,7 +53,7 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 910132,
-      "equity": 911561,
+      "equity": 911804,
       "realized_pnl": -89868,
       "withdrawn_total": 0,
       "trades_count": 47,
@@ -79,13 +79,13 @@
         "risk_money": 4535,
         "t1_done": true,
         "realized_part": 3102,
-        "last_price": 2216000,
-        "unrealized_pnl": 1429,
+        "last_price": 2215000,
+        "unrealized_pnl": 1672,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:25:00",
+      "last_bar_time": "2026-11-29 21:30:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -3063,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:25:00",
+      "last_bar_time": "2026-11-29 21:30:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -8959,
@@ -131,9 +131,16 @@
       "max_drawdown_pct": 12.1,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-11-29 21:30:00",
+        "stop": 95897.92499999999,
+        "t1": 94700.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:25:00",
+      "last_bar_time": "2026-11-29 21:30:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5677,
@@ -142,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29 21:30:26",
+  "updated_at": "2026-11-29 21:35:26",
   "independent_clusters": 173,
   "stop_decomp": {
     "plan_R": -1.0,
