@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 16:30:00",
+      "last_bar_time": "2026-11-29 17:00:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": 0,
@@ -68,7 +68,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 16:30:00",
+      "last_bar_time": "2026-11-29 17:00:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": 0,
@@ -79,30 +79,43 @@
     "XRP": {
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
-      "balance": 957784,
-      "equity": 957784,
-      "realized_pnl": -42216,
+      "balance": 960750,
+      "equity": 963070,
+      "realized_pnl": -39250,
       "withdrawn_total": 0,
       "trades_count": 16,
       "win_rate": 37.5,
       "avg_R": -0.456,
       "sum_R": -7.301,
       "max_drawdown_pct": 5.26,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202611291700S",
         "side": "숏",
         "setup": "구간",
         "grade": "B",
-        "signal_time": "2026-11-29 16:30:00",
-        "stop": 1274.637,
-        "t1": 1253.0445
+        "entry_time": "2026-11-29 17:00:00",
+        "entry": 1265,
+        "stop": 1265,
+        "stop0": 1275,
+        "t1": 1253,
+        "next_target": null,
+        "qty": 554.4659,
+        "qty_open": 277.233,
+        "leverage": 0.73,
+        "risk_money": 4789,
+        "t1_done": true,
+        "realized_part": 2965,
+        "last_price": 1256,
+        "unrealized_pnl": 2320,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
-      "pending_close": null,
-      "last_bar_time": "2026-11-29 16:30:00",
+      "pending_entry": null,
+      "pending_close": "거래량 급증",
+      "last_bar_time": "2026-11-29 17:00:00",
       "today": {
         "date": "2026-11-29",
-        "realized_pnl": 0,
+        "realized_pnl": 2965,
         "no_new_entries": false,
         "reason": null
       }
@@ -123,7 +136,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 16:30:00",
+      "last_bar_time": "2026-11-29 17:00:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": 0,
@@ -132,7 +145,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29 17:25:26",
+  "updated_at": "2026-11-29 17:30:26",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
