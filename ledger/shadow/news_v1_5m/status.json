@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:05:00",
+      "last_bar_time": "2026-11-29 21:10:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5941,
@@ -63,9 +63,16 @@
       "max_drawdown_pct": 9.66,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-11-29 21:10:00",
+        "stop": 2232344.614499999,
+        "t1": 2208000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:05:00",
+      "last_bar_time": "2026-11-29 21:10:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -6164,
@@ -89,7 +96,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:05:00",
+      "last_bar_time": "2026-11-29 21:10:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -9103,
@@ -113,7 +120,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-29 21:05:00",
+      "last_bar_time": "2026-11-29 21:10:00",
       "today": {
         "date": "2026-11-29",
         "realized_pnl": -5677,
@@ -122,7 +129,7 @@
       }
     }
   },
-  "updated_at": "2026-11-29 21:10:27",
+  "updated_at": "2026-11-29 21:15:27",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 171,
@@ -146,7 +153,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-11-29 20:45:20",
+      "last_success": "2026-11-29 21:15:20",
       "error": null
     },
     "extractor": {
@@ -323,7 +330,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 205,
+    "signals": 206,
     "blocked": 5,
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
