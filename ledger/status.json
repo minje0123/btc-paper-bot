@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4641
   },
-  "last_bar_time": "2026-11-29 20:25:00",
-  "last_price": 79961000,
+  "last_bar_time": "2026-11-29 20:30:00",
+  "last_price": 80096000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-11-29 20:30:25",
+  "updated_at": "2026-11-29 20:35:26",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 79961000,
-    "ETH": 2212000,
-    "SOL": 95100.0,
-    "XRP": 1252.0
+    "BTC": 80096000,
+    "ETH": 2215000,
+    "SOL": 95250.0,
+    "XRP": 1253.0
   },
   "last_bar_times": {
-    "BTC": "2026-11-29 20:25:00",
-    "ETH": "2026-11-29 20:25:00",
-    "SOL": "2026-11-29 20:25:00",
-    "XRP": "2026-11-29 20:25:00"
+    "BTC": "2026-11-29 20:30:00",
+    "ETH": "2026-11-29 20:30:00",
+    "SOL": "2026-11-29 20:30:00",
+    "XRP": "2026-11-29 20:30:00"
   },
   "independent_clusters": 21,
   "stop_decomp": {
@@ -99,18 +99,57 @@
     "start": null,
     "until": null
   },
-  "upcoming_events": [],
+  "upcoming_events": [
+    {
+      "time": "2026-12-04 22:30:00",
+      "name": "[일정] Average Hourly Earnings m/m · Non-Farm Employment Change · Unemployment Rat",
+      "coins": "ALL",
+      "window_start": "2026-12-04 22:00:00",
+      "window_end": "2026-12-04 23:00:00",
+      "added_at": "2026-11-29 20:35:20",
+      "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ],
   "event_blocked_signals": [],
   "event_data": {
     "source": "feeds",
     "schedule": "OK",
     "breaking": "OK",
-    "last_success_schedule": "2026-11-29 14:30:34",
+    "last_success_schedule": "2026-11-29 20:35:20",
     "last_success_breaking": "2026-11-29 20:10:40",
-    "upcoming": [],
-    "last_attempt_schedule": "2026-11-29 14:30:34",
+    "upcoming": [
+      {
+        "time": "2026-12-02 00:00:00",
+        "name": "[일정] ISM Manufacturing PMI · JOLTS Job Openings (USD)",
+        "importance": "medium",
+        "coins": "ALL",
+        "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+      },
+      {
+        "time": "2026-12-04 00:00:00",
+        "name": "[일정] ISM Services PMI (USD)",
+        "importance": "medium",
+        "coins": "ALL",
+        "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+      },
+      {
+        "time": "2026-12-04 22:30:00",
+        "name": "[일정] Average Hourly Earnings m/m · Non-Farm Employment Change · Unemployment Rat",
+        "importance": "high",
+        "coins": "ALL",
+        "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+      },
+      {
+        "time": "2026-12-05 00:00:00",
+        "name": "[일정] Prelim UoM Consumer Sentiment · Prelim UoM Inflation Expectations (USD)",
+        "importance": "medium",
+        "coins": "ALL",
+        "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+      }
+    ],
+    "last_attempt_schedule": "2026-11-29 20:35:20",
     "last_attempt_breaking": "2026-11-29 20:10:40",
-    "schedule_items_last": 6,
+    "schedule_items_last": 8,
     "breaking_items_last": 75,
     "schedule_error": null,
     "breaking_error": null,
@@ -118,8 +157,8 @@
     "sources": {
       "ff_thisweek": {
         "ok": true,
-        "last_success": "2026-11-29 14:30:34",
-        "count": 6,
+        "last_success": "2026-11-29 20:35:20",
+        "count": 8,
         "error": null,
         "optional": false
       },
