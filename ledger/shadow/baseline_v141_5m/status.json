@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 213,
-  "win_rate": 39.0,
-  "avg_R": -0.408,
-  "sum_R": -86.837,
+  "trades_count": 214,
+  "win_rate": 38.8,
+  "avg_R": -0.412,
+  "sum_R": -88.177,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 08:25:00",
+      "last_bar_time": "2026-11-30 08:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -4526,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 08:25:00",
+      "last_bar_time": "2026-11-30 08:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -3990,
@@ -76,43 +76,23 @@
     "XRP": {
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
-      "balance": 809053,
-      "equity": 806446,
-      "realized_pnl": -190947,
+      "balance": 802666,
+      "equity": 802666,
+      "realized_pnl": -197334,
       "withdrawn_total": 0,
-      "trades_count": 60,
-      "win_rate": 35.0,
-      "avg_R": -0.625,
-      "sum_R": -37.489,
+      "trades_count": 61,
+      "win_rate": 34.4,
+      "avg_R": -0.637,
+      "sum_R": -38.83,
       "max_drawdown_pct": 20.43,
-      "has_position": true,
-      "position": {
-        "id": "202611300810S",
-        "side": "숏",
-        "setup": "구간",
-        "grade": "B",
-        "entry_time": "2026-11-30 08:10:00",
-        "entry": 1256,
-        "stop": 1263,
-        "stop0": 1263,
-        "t1": 1249,
-        "next_target": null,
-        "qty": 718.3916,
-        "qty_open": 718.3916,
-        "leverage": 1.12,
-        "risk_money": 4045,
-        "t1_done": false,
-        "realized_part": 0,
-        "last_price": 1259,
-        "unrealized_pnl": -2606,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 08:25:00",
+      "last_bar_time": "2026-11-30 08:30:00",
       "today": {
         "date": "2026-11-30",
-        "realized_pnl": -96,
+        "realized_pnl": -6483,
         "no_new_entries": false,
         "reason": null
       }
@@ -133,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 08:25:00",
+      "last_bar_time": "2026-11-30 08:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -1392,
@@ -142,18 +122,18 @@
       }
     }
   },
-  "updated_at": "2026-11-30 08:30:25",
-  "independent_clusters": 180,
+  "updated_at": "2026-11-30 08:35:33",
+  "independent_clusters": 181,
   "stop_decomp": {
     "plan_R": -1.0,
-    "gap_R": -0.001,
-    "slip_R": -0.071,
+    "gap_R": -0.0009,
+    "slip_R": -0.0716,
     "fee_entry_R": -0.0917,
     "fee_exit_R": -0.0918,
-    "sum_R": -1.2554,
-    "R": -1.2554,
-    "risk_ratio": 1.0651,
-    "n": 127
+    "sum_R": -1.2561,
+    "R": -1.2561,
+    "risk_ratio": 1.0659,
+    "n": 128
   },
   "r_definition": "R = 거래 손익(수수료 포함) ÷ (수량 × |진입 체결가 − 최초 손절가|)"
 }
