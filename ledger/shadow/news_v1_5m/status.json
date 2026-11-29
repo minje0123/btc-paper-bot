@@ -29,7 +29,7 @@
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
       "balance": 957535,
-      "equity": 960433,
+      "equity": 960478,
       "realized_pnl": -42465,
       "withdrawn_total": 0,
       "trades_count": 31,
@@ -55,13 +55,13 @@
         "risk_money": 4788,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 82078000,
-        "unrealized_pnl": 2898,
+        "last_price": 82082000,
+        "unrealized_pnl": 2943,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 03:40:00",
+      "last_bar_time": "2026-11-30 03:45:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": 218,
@@ -105,7 +105,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 03:40:00",
+      "last_bar_time": "2026-11-30 03:45:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": 2157,
@@ -149,7 +149,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 03:40:00",
+      "last_bar_time": "2026-11-30 03:45:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": 0,
@@ -161,7 +161,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 880116,
-      "equity": 878797,
+      "equity": 879715,
       "realized_pnl": -119884,
       "withdrawn_total": 0,
       "trades_count": 68,
@@ -187,13 +187,13 @@
         "risk_money": 4401,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 98000,
-        "unrealized_pnl": -1319,
+        "last_price": 98250,
+        "unrealized_pnl": -401,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 03:40:00",
+      "last_bar_time": "2026-11-30 03:45:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": 0,
@@ -202,7 +202,7 @@
       }
     }
   },
-  "updated_at": "2026-11-30 03:45:27",
+  "updated_at": "2026-11-30 03:50:27",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 175,
