@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 07:25:00",
+      "last_bar_time": "2026-11-30 07:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -4526,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 07:25:00",
+      "last_bar_time": "2026-11-30 07:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -3990,
@@ -96,7 +96,7 @@
         "stop": 1271,
         "stop0": 1281,
         "t1": 1258,
-        "next_target": null,
+        "next_target": 1257,
         "qty": 464.9097,
         "qty_open": 232.4549,
         "leverage": 0.74,
@@ -109,7 +109,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 07:25:00",
+      "last_bar_time": "2026-11-30 07:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -3056,
@@ -133,7 +133,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-11-30 07:25:00",
+      "last_bar_time": "2026-11-30 07:30:00",
       "today": {
         "date": "2026-11-30",
         "realized_pnl": -1392,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-11-30 07:30:46",
+  "updated_at": "2026-11-30 07:35:25",
   "independent_clusters": 180,
   "stop_decomp": {
     "plan_R": -1.0,
