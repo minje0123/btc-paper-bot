@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 07:55:00",
+      "last_bar_time": "2026-12-01 08:00:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": 7370,
@@ -63,9 +63,16 @@
       "max_drawdown_pct": 11.8,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-01 08:00:00",
+        "stop": 2236881.0,
+        "t1": 2256000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-01 07:55:00",
+      "last_bar_time": "2026-12-01 08:00:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": -8365,
@@ -89,7 +96,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 07:55:00",
+      "last_bar_time": "2026-12-01 08:00:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": -11670,
@@ -101,7 +108,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 869991,
-      "equity": 869991,
+      "equity": 869476,
       "realized_pnl": -130009,
       "withdrawn_total": 0,
       "trades_count": 73,
@@ -109,18 +116,31 @@
       "avg_R": -0.364,
       "sum_R": -26.598,
       "max_drawdown_pct": 13.25,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202612010800L",
         "side": "롱",
         "setup": "구간",
         "grade": "B",
-        "signal_time": "2026-12-01 07:55:00",
-        "stop": 96704.773425,
-        "t1": 97850.0
+        "entry_time": "2026-12-01 08:00:00",
+        "entry": 97210,
+        "stop": 96705,
+        "stop0": 96705,
+        "t1": 97850,
+        "next_target": null,
+        "qty": 8.7837,
+        "qty_open": 8.7837,
+        "leverage": 0.98,
+        "risk_money": 4350,
+        "t1_done": false,
+        "realized_part": 0,
+        "last_price": 97200,
+        "unrealized_pnl": -515,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 07:55:00",
+      "last_bar_time": "2026-12-01 08:00:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": 0,
@@ -129,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-12-01 08:00:24",
+  "updated_at": "2026-12-01 08:05:24",
   "independent_clusters": 190,
   "stop_decomp": {
     "plan_R": -1.0,
