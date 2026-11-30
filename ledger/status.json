@@ -26,7 +26,19 @@
   "max_drawdown_pct": 10.65,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-SOL",
+    "coin": "SOL",
+    "side": "숏",
+    "setup": "구간",
+    "grade": "A",
+    "signal_time": "2026-11-30 23:45:00",
+    "signal_close": 95900.0,
+    "stop": 96398.175,
+    "t1": 95500.0,
+    "qty": 8.9868,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-11-30",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4477
   },
-  "last_bar_time": "2026-11-30 23:40:00",
-  "last_price": 80360000,
+  "last_bar_time": "2026-11-30 23:45:00",
+  "last_price": 80108000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-11-30 23:45:24",
+  "updated_at": "2026-11-30 23:50:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 4477,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-SOL",
+      "coin": "SOL",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "A",
+      "signal_time": "2026-11-30 23:45:00",
+      "signal_close": 95900.0,
+      "stop": 96398.175,
+      "t1": 95500.0,
+      "qty": 8.9868,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 4477,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 80360000,
-    "ETH": 2230000,
-    "SOL": 96100.0,
-    "XRP": 1266.0
+    "BTC": 80108000,
+    "ETH": 2222000,
+    "SOL": 95900.0,
+    "XRP": 1263.0
   },
   "last_bar_times": {
-    "BTC": "2026-11-30 23:40:00",
-    "ETH": "2026-11-30 23:40:00",
-    "SOL": "2026-11-30 23:40:00",
-    "XRP": "2026-11-30 23:40:00"
+    "BTC": "2026-11-30 23:45:00",
+    "ETH": "2026-11-30 23:45:00",
+    "SOL": "2026-11-30 23:45:00",
+    "XRP": "2026-11-30 23:45:00"
   },
   "independent_clusters": 32,
   "stop_decomp": {
@@ -116,7 +144,7 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-11-30 20:40:20",
-    "last_success_breaking": "2026-11-30 23:15:21",
+    "last_success_breaking": "2026-11-30 23:50:21",
     "upcoming": [
       {
         "time": "2026-12-02 00:00:00",
@@ -148,7 +176,7 @@
       }
     ],
     "last_attempt_schedule": "2026-11-30 20:40:20",
-    "last_attempt_breaking": "2026-11-30 23:15:21",
+    "last_attempt_breaking": "2026-11-30 23:50:21",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -171,21 +199,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-11-30 23:15:21",
+        "last_success": "2026-11-30 23:50:21",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-11-30 23:15:21",
+        "last_success": "2026-11-30 23:50:21",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-11-30 23:15:21",
+        "last_success": "2026-11-30 23:50:21",
         "count": 20,
         "error": null,
         "optional": false
@@ -200,7 +228,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-11-30 23:15:21",
+      "last_success": "2026-11-30 23:50:21",
       "error": null
     },
     "extractor": {
