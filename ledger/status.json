@@ -17,9 +17,9 @@
   "total_value": 889696,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 884000,
+  "equity": 884275,
   "realized_pnl": -110304,
-  "unrealized_pnl": -5697,
+  "unrealized_pnl": -5422,
   "trades_count": 44,
   "win_rate": 36.4,
   "avg_R": -0.512,
@@ -44,8 +44,8 @@
     "risk_money": 4481,
     "t1_done": false,
     "realized_part": 0,
-    "last_price": 1259.0,
-    "unrealized_pnl": -2452,
+    "last_price": 1258.0,
+    "unrealized_pnl": -1776,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4448
   },
-  "last_bar_time": "2026-12-01 01:55:00",
-  "last_price": 79721000,
+  "last_bar_time": "2026-12-01 02:00:00",
+  "last_price": 79849000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-01 02:00:26",
+  "updated_at": "2026-12-01 02:05:28",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,8 +106,8 @@
       "risk_money": 4481,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 1259.0,
-      "unrealized_pnl": -2452,
+      "last_price": 1258.0,
+      "unrealized_pnl": -1776,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     },
@@ -130,24 +130,24 @@
       "risk_money": 4448,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 2213000,
-      "unrealized_pnl": -3245,
+      "last_price": 2214000,
+      "unrealized_pnl": -3646,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 79721000,
-    "ETH": 2213000,
-    "SOL": 95800.0,
-    "XRP": 1259.0
+    "BTC": 79849000,
+    "ETH": 2214000,
+    "SOL": 95900.0,
+    "XRP": 1258.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-01 01:55:00",
-    "ETH": "2026-12-01 01:55:00",
-    "SOL": "2026-12-01 01:55:00",
-    "XRP": "2026-12-01 01:55:00"
+    "BTC": "2026-12-01 02:00:00",
+    "ETH": "2026-12-01 02:00:00",
+    "SOL": "2026-12-01 02:00:00",
+    "XRP": "2026-12-01 02:00:00"
   },
   "independent_clusters": 34,
   "stop_decomp": {
@@ -278,13 +278,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-11-30 22:25:20",
-      "title": "DeFi Basics",
+      "decided_at": "2026-12-01 02:05:21",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
