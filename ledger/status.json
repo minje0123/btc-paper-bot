@@ -17,9 +17,9 @@
   "total_value": 881681,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 886555,
+  "equity": 882841,
   "realized_pnl": -118319,
-  "unrealized_pnl": 4874,
+  "unrealized_pnl": 1160,
   "trades_count": 49,
   "win_rate": 36.7,
   "avg_R": -0.484,
@@ -44,8 +44,8 @@
     "risk_money": 4408,
     "t1_done": false,
     "realized_part": 0,
-    "last_price": 97650.0,
-    "unrealized_pnl": 3484,
+    "last_price": 97450.0,
+    "unrealized_pnl": 1704,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4408
   },
-  "last_bar_time": "2026-12-01 08:15:00",
-  "last_price": 80485000,
+  "last_bar_time": "2026-12-01 08:20:00",
+  "last_price": 80450000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-01 08:20:38",
+  "updated_at": "2026-12-01 08:25:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,8 +106,8 @@
       "risk_money": 4408,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 97650.0,
-      "unrealized_pnl": 3484,
+      "last_price": 97450.0,
+      "unrealized_pnl": 1704,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     },
@@ -130,24 +130,24 @@
       "risk_money": 4408,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 2252000,
-      "unrealized_pnl": 1390,
+      "last_price": 2248000,
+      "unrealized_pnl": -543,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80485000,
-    "ETH": 2252000,
-    "SOL": 97650.0,
-    "XRP": 1273.0
+    "BTC": 80450000,
+    "ETH": 2248000,
+    "SOL": 97450.0,
+    "XRP": 1270.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-01 08:15:00",
-    "ETH": "2026-12-01 08:15:00",
-    "SOL": "2026-12-01 08:15:00",
-    "XRP": "2026-12-01 08:15:00"
+    "BTC": "2026-12-01 08:20:00",
+    "ETH": "2026-12-01 08:20:00",
+    "SOL": "2026-12-01 08:20:00",
+    "XRP": "2026-12-01 08:20:00"
   },
   "independent_clusters": 38,
   "stop_decomp": {
