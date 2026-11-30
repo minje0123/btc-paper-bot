@@ -5,21 +5,21 @@
   "account_note": "뉴스 차단·일일 목표 보호·첫 승 절반·주간 출금 비활성. 그림자는 코인별 독립, 본 장부는 100만 원 공유.",
   "start_time": "2026-11-26 10:50:00",
   "initial_capital": 1000000.0,
-  "balance": 881681,
-  "trading_seed": 881681,
-  "risk_per_trade_won": 4408,
+  "balance": 884095,
+  "trading_seed": 884095,
+  "risk_per_trade_won": 4420,
   "risk_pct": 0.5,
   "reduced_risk_pct": 0.5,
   "withdrawn_total": 0,
   "withdraw_pct": 0.0,
   "first_win_half": false,
   "withdrawals": [],
-  "total_value": 881681,
+  "total_value": 884095,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 884545,
-  "realized_pnl": -118319,
-  "unrealized_pnl": 2864,
+  "equity": 886852,
+  "realized_pnl": -115905,
+  "unrealized_pnl": 2757,
   "trades_count": 49,
   "win_rate": 36.7,
   "avg_R": -0.484,
@@ -34,25 +34,25 @@
     "grade": "B",
     "entry_time": "2026-12-01 08:00:00",
     "entry": 97210.0,
-    "stop": 96704.7734,
+    "stop": 97210.0,
     "stop0": 96704.7734,
     "t1": 97850.0,
     "next_target": null,
     "qty": 8.9017,
-    "qty_open": 8.9017,
+    "qty_open": 4.4509,
     "leverage": 0.98,
     "risk_money": 4408,
-    "t1_done": false,
-    "realized_part": 0,
-    "last_price": 97750.0,
-    "unrealized_pnl": 4374,
+    "t1_done": true,
+    "realized_part": 2414,
+    "last_price": 98000.0,
+    "unrealized_pnl": 3300,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
   "pending_close": null,
   "today": {
     "date": "2026-12-01",
-    "realized_pnl": -14568,
+    "realized_pnl": -12153,
     "consecutive_losses": 1,
     "no_new_entries": false,
     "reason": null,
@@ -67,13 +67,13 @@
     "first_trade_result": "손실",
     "next_size_factor": 1.0,
     "next_size_mode": "보통",
-    "next_risk_won": 4408
+    "next_risk_won": 4420
   },
-  "last_bar_time": "2026-12-01 08:30:00",
-  "last_price": 80400000,
+  "last_bar_time": "2026-12-01 08:35:00",
+  "last_price": 80495000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-01 08:35:23",
+  "updated_at": "2026-12-01 08:40:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -85,7 +85,7 @@
   "max_open_risk_pct": 0.0,
   "open_positions_count": 2,
   "open_risk_won": 8817,
-  "open_risk_pct": 1.0,
+  "open_risk_pct": 0.997,
   "positions": [
     {
       "market": "KRW-SOL",
@@ -96,18 +96,18 @@
       "grade": "B",
       "entry_time": "2026-12-01 08:00:00",
       "entry": 97210.0,
-      "stop": 96704.7734,
+      "stop": 97210.0,
       "stop0": 96704.7734,
       "t1": 97850.0,
       "next_target": null,
       "qty": 8.9017,
-      "qty_open": 8.9017,
+      "qty_open": 4.4509,
       "leverage": 0.98,
       "risk_money": 4408,
-      "t1_done": false,
-      "realized_part": 0,
-      "last_price": 97750.0,
-      "unrealized_pnl": 4374,
+      "t1_done": true,
+      "realized_part": 2414,
+      "last_price": 98000.0,
+      "unrealized_pnl": 3300,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     },
@@ -130,24 +130,24 @@
       "risk_money": 4408,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 2246000,
-      "unrealized_pnl": -1510,
+      "last_price": 2248000,
+      "unrealized_pnl": -543,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80400000,
-    "ETH": 2246000,
-    "SOL": 97750.0,
-    "XRP": 1270.0
+    "BTC": 80495000,
+    "ETH": 2248000,
+    "SOL": 98000.0,
+    "XRP": 1272.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-01 08:30:00",
-    "ETH": "2026-12-01 08:30:00",
-    "SOL": "2026-12-01 08:30:00",
-    "XRP": "2026-12-01 08:30:00"
+    "BTC": "2026-12-01 08:35:00",
+    "ETH": "2026-12-01 08:35:00",
+    "SOL": "2026-12-01 08:35:00",
+    "XRP": "2026-12-01 08:35:00"
   },
   "independent_clusters": 38,
   "stop_decomp": {
@@ -186,8 +186,8 @@
     "source": "feeds",
     "schedule": "OK",
     "breaking": "OK",
-    "last_success_schedule": "2026-12-01 02:40:20",
-    "last_success_breaking": "2026-12-01 08:10:20",
+    "last_success_schedule": "2026-12-01 08:40:20",
+    "last_success_breaking": "2026-12-01 08:40:20",
     "upcoming": [
       {
         "time": "2026-12-01 08:15:00",
@@ -225,8 +225,8 @@
         "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
       }
     ],
-    "last_attempt_schedule": "2026-12-01 02:40:20",
-    "last_attempt_breaking": "2026-12-01 08:10:20",
+    "last_attempt_schedule": "2026-12-01 08:40:20",
+    "last_attempt_breaking": "2026-12-01 08:40:20",
     "schedule_items_last": 8,
     "breaking_items_last": 74,
     "schedule_error": null,
@@ -235,7 +235,7 @@
     "sources": {
       "ff_thisweek": {
         "ok": true,
-        "last_success": "2026-12-01 02:40:20",
+        "last_success": "2026-12-01 08:40:20",
         "count": 8,
         "error": null,
         "optional": false
@@ -249,21 +249,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-12-01 08:10:20",
+        "last_success": "2026-12-01 08:40:20",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-12-01 08:10:20",
+        "last_success": "2026-12-01 08:40:20",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-12-01 08:10:20",
+        "last_success": "2026-12-01 08:40:20",
         "count": 19,
         "error": null,
         "optional": false
@@ -278,7 +278,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-01 08:10:20",
+      "last_success": "2026-12-01 08:40:20",
       "error": null
     },
     "extractor": {
