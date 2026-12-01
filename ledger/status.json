@@ -17,9 +17,9 @@
   "total_value": 867023,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 863640,
+  "equity": 864114,
   "realized_pnl": -132977,
-  "unrealized_pnl": -3383,
+  "unrealized_pnl": -2908,
   "trades_count": 61,
   "win_rate": 39.3,
   "avg_R": -0.445,
@@ -44,8 +44,8 @@
     "risk_money": 4335,
     "t1_done": false,
     "realized_part": 0,
-    "last_price": 2257000,
-    "unrealized_pnl": -3383,
+    "last_price": 2256000,
+    "unrealized_pnl": -2908,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4335
   },
-  "last_bar_time": "2026-12-02 06:15:00",
-  "last_price": 81049000,
+  "last_bar_time": "2026-12-02 06:20:00",
+  "last_price": 80995000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 06:20:23",
+  "updated_at": "2026-12-02 06:25:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,24 +106,24 @@
       "risk_money": 4335,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 2257000,
-      "unrealized_pnl": -3383,
+      "last_price": 2256000,
+      "unrealized_pnl": -2908,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 81049000,
-    "ETH": 2257000,
+    "BTC": 80995000,
+    "ETH": 2256000,
     "SOL": 98500.0,
-    "XRP": 1285.0
+    "XRP": 1284.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 06:15:00",
-    "ETH": "2026-12-02 06:15:00",
-    "SOL": "2026-12-02 06:15:00",
-    "XRP": "2026-12-02 06:15:00"
+    "BTC": "2026-12-02 06:20:00",
+    "ETH": "2026-12-02 06:20:00",
+    "SOL": "2026-12-02 06:20:00",
+    "XRP": "2026-12-02 06:20:00"
   },
   "independent_clusters": 48,
   "stop_decomp": {
@@ -147,15 +147,6 @@
     "until": null
   },
   "upcoming_events": [
-    {
-      "time": "2026-12-02 04:25:00",
-      "name": "[돌발] 해킹/익스플로잇 (BTC): Binance dusts thousands of bitcoin addresses with",
-      "coins": "BTC",
-      "window_start": "2026-12-02 04:25:00",
-      "window_end": "2026-12-02 06:25:00",
-      "added_at": "2026-12-02 04:20:20",
-      "source": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
-    },
     {
       "time": "2026-12-04 22:30:00",
       "name": "[일정] Average Hourly Earnings m/m · Non-Farm Employment Change · Unemployment Rat",
