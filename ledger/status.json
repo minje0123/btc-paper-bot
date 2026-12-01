@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4335
   },
-  "last_bar_time": "2026-12-02 04:40:00",
-  "last_price": 81647000,
+  "last_bar_time": "2026-12-02 04:45:00",
+  "last_price": 81581000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 04:45:24",
+  "updated_at": "2026-12-02 04:50:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 81647000,
-    "ETH": 2273000,
-    "SOL": 99100.0,
+    "BTC": 81581000,
+    "ETH": 2269000,
+    "SOL": 99050.0,
     "XRP": 1288.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 04:40:00",
-    "ETH": "2026-12-02 04:40:00",
-    "SOL": "2026-12-02 04:40:00",
-    "XRP": "2026-12-02 04:40:00"
+    "BTC": "2026-12-02 04:45:00",
+    "ETH": "2026-12-02 04:45:00",
+    "SOL": "2026-12-02 04:45:00",
+    "XRP": "2026-12-02 04:45:00"
   },
   "independent_clusters": 48,
   "stop_decomp": {
@@ -125,7 +125,7 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-12-02 02:40:21",
-    "last_success_breaking": "2026-12-02 04:20:20",
+    "last_success_breaking": "2026-12-02 04:50:20",
     "upcoming": [
       {
         "time": "2026-12-02 04:25:00",
@@ -157,7 +157,7 @@
       }
     ],
     "last_attempt_schedule": "2026-12-02 02:40:21",
-    "last_attempt_breaking": "2026-12-02 04:20:20",
+    "last_attempt_breaking": "2026-12-02 04:50:20",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -180,21 +180,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-12-02 04:20:20",
+        "last_success": "2026-12-02 04:50:20",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-12-02 04:20:20",
+        "last_success": "2026-12-02 04:50:20",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-12-02 04:20:20",
+        "last_success": "2026-12-02 04:50:20",
         "count": 20,
         "error": null,
         "optional": false
@@ -209,7 +209,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-02 04:20:20",
+      "last_success": "2026-12-02 04:50:20",
       "error": null
     },
     "extractor": {
