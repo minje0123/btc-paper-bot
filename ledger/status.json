@@ -17,9 +17,9 @@
   "total_value": 883007,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 882200,
+  "equity": 881497,
   "realized_pnl": -116993,
-  "unrealized_pnl": -806,
+  "unrealized_pnl": -1510,
   "trades_count": 52,
   "win_rate": 38.5,
   "avg_R": -0.452,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4415
   },
-  "last_bar_time": "2026-12-01 15:55:00",
-  "last_price": 81180000,
+  "last_bar_time": "2026-12-01 16:00:00",
+  "last_price": 81136000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-01 16:00:24",
+  "updated_at": "2026-12-01 16:05:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -130,24 +130,24 @@
       "risk_money": 4407,
       "t1_done": true,
       "realized_part": 1577,
-      "last_price": 2277000,
-      "unrealized_pnl": 1611,
+      "last_price": 2274000,
+      "unrealized_pnl": 907,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 81180000,
-    "ETH": 2277000,
-    "SOL": 98000.0,
+    "BTC": 81136000,
+    "ETH": 2274000,
+    "SOL": 97850.0,
     "XRP": 1275.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-01 15:55:00",
-    "ETH": "2026-12-01 15:55:00",
-    "SOL": "2026-12-01 15:55:00",
-    "XRP": "2026-12-01 15:55:00"
+    "BTC": "2026-12-01 16:00:00",
+    "ETH": "2026-12-01 16:00:00",
+    "SOL": "2026-12-01 16:00:00",
+    "XRP": "2026-12-01 16:00:00"
   },
   "independent_clusters": 40,
   "stop_decomp": {
