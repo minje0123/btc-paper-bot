@@ -418,13 +418,13 @@
    "fails": 3
   },
   "dad1349a4357": {
-   "status": "queued",
-   "fails": 2
+   "status": "failed",
+   "fails": 3
   }
  },
  "extractor": {
-  "queue": 1,
-  "last_attempt": "2026-12-01 22:55:21",
+  "queue": 0,
+  "last_attempt": "2026-12-01 23:00:20",
   "state": "FAIL",
   "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "backoff_until": "2026-11-27 14:35:20",
@@ -482,11 +482,11 @@
    }
   }
  },
- "elapsed_s": 1.78,
+ "elapsed_s": 1.23,
  "note": "news_v1 기록 전용 파이프라인 상태(봇이 갱신). 본 장부·baseline·v4 뉴스 정책과 무관. collector=뉴스 수집기, extractor=Gemini 사실 추출 — 두 실패는 따로 기록.",
  "last_decision": {
-  "decided_at": "2026-12-01 19:20:21",
-  "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+  "decided_at": "2026-12-01 23:00:20",
+  "title": "Judge backs six-week deadline to return crypto from Binance hack",
   "decision": "EXTRACTOR_FAILED",
   "rows": null,
   "targets": null,
