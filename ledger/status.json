@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4335
   },
-  "last_bar_time": "2026-12-02 04:20:00",
-  "last_price": 81645000,
+  "last_bar_time": "2026-12-02 04:25:00",
+  "last_price": 81639000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 04:25:24",
+  "updated_at": "2026-12-02 04:30:26",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 81645000,
+    "BTC": 81639000,
     "ETH": 2272000,
-    "SOL": 98900.0,
+    "SOL": 98950.0,
     "XRP": 1287.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 04:20:00",
-    "ETH": "2026-12-02 04:20:00",
-    "SOL": "2026-12-02 04:20:00",
-    "XRP": "2026-12-02 04:20:00"
+    "BTC": "2026-12-02 04:25:00",
+    "ETH": "2026-12-02 04:25:00",
+    "SOL": "2026-12-02 04:25:00",
+    "XRP": "2026-12-02 04:25:00"
   },
   "independent_clusters": 48,
   "stop_decomp": {
@@ -216,20 +216,20 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-01 23:00:20",
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "decided_at": "2026-12-02 04:30:21",
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
       "effective_at": null,
       "window_end": null,
       "rules_version": "news_rules_v1.0",
-      "diff": "둘 다 차단 없음"
+      "diff": "기존만 차단"
     },
     "holds_active": 0
   }
