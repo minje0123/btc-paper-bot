@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 229,
-  "win_rate": 39.3,
-  "avg_R": -0.404,
-  "sum_R": -92.406,
+  "trades_count": 230,
+  "win_rate": 39.6,
+  "avg_R": -0.401,
+  "sum_R": -92.213,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -39,9 +39,16 @@
       "max_drawdown_pct": 5.48,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-01 18:30:00",
+        "stop": 81699130.0,
+        "t1": 82601305.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-01 18:25:00",
+      "last_bar_time": "2026-12-01 18:30:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": 7370,
@@ -52,43 +59,23 @@
     "ETH": {
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
-      "balance": 889342,
-      "equity": 889524,
-      "realized_pnl": -110658,
+      "balance": 889068,
+      "equity": 889068,
+      "realized_pnl": -110932,
       "withdrawn_total": 0,
-      "trades_count": 56,
-      "win_rate": 39.3,
-      "avg_R": -0.362,
-      "sum_R": -20.256,
+      "trades_count": 57,
+      "win_rate": 40.4,
+      "avg_R": -0.352,
+      "sum_R": -20.063,
       "max_drawdown_pct": 11.93,
-      "has_position": true,
-      "position": {
-        "id": "202612011810S",
-        "side": "숏",
-        "setup": "구간",
-        "grade": "B",
-        "entry_time": "2026-12-01 18:10:00",
-        "entry": 2288000,
-        "stop": 2288000,
-        "stop0": 2299445,
-        "t1": 2280000,
-        "next_target": 2275000,
-        "qty": 0.4251,
-        "qty_open": 0.2126,
-        "leverage": 1.1,
-        "risk_money": 4441,
-        "t1_done": true,
-        "realized_part": 1215,
-        "last_price": 2286000,
-        "unrealized_pnl": 182,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
-      "pending_close": "반대 장악형",
-      "last_bar_time": "2026-12-01 18:25:00",
+      "pending_close": null,
+      "last_bar_time": "2026-12-01 18:30:00",
       "today": {
         "date": "2026-12-01",
-        "realized_pnl": -10731,
+        "realized_pnl": -11004,
         "no_new_entries": false,
         "reason": null
       }
@@ -109,7 +96,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 18:25:00",
+      "last_bar_time": "2026-12-01 18:30:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": -8857,
@@ -133,7 +120,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 18:25:00",
+      "last_bar_time": "2026-12-01 18:30:00",
       "today": {
         "date": "2026-12-01",
         "realized_pnl": 7065,
@@ -142,8 +129,8 @@
       }
     }
   },
-  "updated_at": "2026-12-01 18:30:23",
-  "independent_clusters": 194,
+  "updated_at": "2026-12-01 18:35:26",
+  "independent_clusters": 195,
   "stop_decomp": {
     "plan_R": -1.0,
     "gap_R": -0.0015,
