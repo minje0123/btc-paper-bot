@@ -41,10 +41,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 23:55:00",
+      "last_bar_time": "2026-12-02 00:00:00",
       "today": {
-        "date": "2026-12-01",
-        "realized_pnl": -4542,
+        "date": "2026-12-02",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -65,10 +65,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 23:55:00",
+      "last_bar_time": "2026-12-02 00:00:00",
       "today": {
-        "date": "2026-12-01",
-        "realized_pnl": -6271,
+        "date": "2026-12-02",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -89,10 +89,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 23:55:00",
+      "last_bar_time": "2026-12-02 00:00:00",
       "today": {
-        "date": "2026-12-01",
-        "realized_pnl": -14436,
+        "date": "2026-12-02",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -113,16 +113,16 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-01 23:55:00",
+      "last_bar_time": "2026-12-02 00:00:00",
       "today": {
-        "date": "2026-12-01",
-        "realized_pnl": 2005,
+        "date": "2026-12-02",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-12-02 00:00:24",
+  "updated_at": "2026-12-02 00:05:24",
   "independent_clusters": 199,
   "stop_decomp": {
     "plan_R": -1.0,
