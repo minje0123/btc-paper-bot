@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4335
   },
-  "last_bar_time": "2026-12-02 04:10:00",
-  "last_price": 81731000,
+  "last_bar_time": "2026-12-02 04:15:00",
+  "last_price": 81750000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 04:15:24",
+  "updated_at": "2026-12-02 04:20:27",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 81731000,
-    "ETH": 2271000,
-    "SOL": 98950.0,
-    "XRP": 1287.0
+    "BTC": 81750000,
+    "ETH": 2274000,
+    "SOL": 99150.0,
+    "XRP": 1288.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 04:10:00",
-    "ETH": "2026-12-02 04:10:00",
-    "SOL": "2026-12-02 04:10:00",
-    "XRP": "2026-12-02 04:10:00"
+    "BTC": "2026-12-02 04:15:00",
+    "ETH": "2026-12-02 04:15:00",
+    "SOL": "2026-12-02 04:15:00",
+    "XRP": "2026-12-02 04:15:00"
   },
   "independent_clusters": 48,
   "stop_decomp": {
@@ -101,6 +101,15 @@
   },
   "upcoming_events": [
     {
+      "time": "2026-12-02 04:25:00",
+      "name": "[돌발] 해킹/익스플로잇 (BTC): Binance dusts thousands of bitcoin addresses with",
+      "coins": "BTC",
+      "window_start": "2026-12-02 04:25:00",
+      "window_end": "2026-12-02 06:25:00",
+      "added_at": "2026-12-02 04:20:20",
+      "source": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+    },
+    {
       "time": "2026-12-04 22:30:00",
       "name": "[일정] Average Hourly Earnings m/m · Non-Farm Employment Change · Unemployment Rat",
       "coins": "ALL",
@@ -116,8 +125,15 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-12-02 02:40:21",
-    "last_success_breaking": "2026-12-02 03:45:21",
+    "last_success_breaking": "2026-12-02 04:20:20",
     "upcoming": [
+      {
+        "time": "2026-12-02 04:25:00",
+        "name": "[돌발] 해킹/익스플로잇 (BTC): Binance dusts thousands of bitcoin addresses with",
+        "importance": "high",
+        "coins": "BTC",
+        "source": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+      },
       {
         "time": "2026-12-04 00:00:00",
         "name": "[일정] ISM Services PMI (USD)",
@@ -141,7 +157,7 @@
       }
     ],
     "last_attempt_schedule": "2026-12-02 02:40:21",
-    "last_attempt_breaking": "2026-12-02 03:45:21",
+    "last_attempt_breaking": "2026-12-02 04:20:20",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -164,21 +180,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-12-02 03:45:21",
+        "last_success": "2026-12-02 04:20:20",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-12-02 03:45:21",
+        "last_success": "2026-12-02 04:20:20",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-12-02 03:45:21",
+        "last_success": "2026-12-02 04:20:20",
         "count": 20,
         "error": null,
         "optional": false
@@ -193,14 +209,14 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-02 03:45:21",
+      "last_success": "2026-12-02 04:20:20",
       "error": null
     },
     "extractor": {
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 0,
+      "queue": 1,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
