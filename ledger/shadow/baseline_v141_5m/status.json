@@ -29,7 +29,7 @@
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
       "balance": 955571,
-      "equity": 955221,
+      "equity": 955925,
       "realized_pnl": -44429,
       "withdrawn_total": 0,
       "trades_count": 36,
@@ -55,13 +55,13 @@
         "risk_money": 4778,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 80562000,
-        "unrealized_pnl": -350,
+        "last_price": 80493000,
+        "unrealized_pnl": 354,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-02 15:15:00",
+      "last_bar_time": "2026-12-02 15:20:00",
       "today": {
         "date": "2026-12-02",
         "realized_pnl": 0,
@@ -85,7 +85,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-02 15:15:00",
+      "last_bar_time": "2026-12-02 15:20:00",
       "today": {
         "date": "2026-12-02",
         "realized_pnl": -17273,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-02 15:15:00",
+      "last_bar_time": "2026-12-02 15:20:00",
       "today": {
         "date": "2026-12-02",
         "realized_pnl": 0,
@@ -121,7 +121,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 871995,
-      "equity": 873399,
+      "equity": 873690,
       "realized_pnl": -128005,
       "withdrawn_total": 0,
       "trades_count": 76,
@@ -147,13 +147,13 @@
         "risk_money": 4360,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 97300,
-        "unrealized_pnl": 1404,
+        "last_price": 97250,
+        "unrealized_pnl": 1695,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-02 15:15:00",
+      "last_bar_time": "2026-12-02 15:20:00",
       "today": {
         "date": "2026-12-02",
         "realized_pnl": 0,
@@ -162,7 +162,7 @@
       }
     }
   },
-  "updated_at": "2026-12-02 15:20:24",
+  "updated_at": "2026-12-02 15:25:25",
   "independent_clusters": 202,
   "stop_decomp": {
     "plan_R": -1.0,
