@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4228
   },
-  "last_bar_time": "2026-12-02 20:35:00",
-  "last_price": 80617000,
+  "last_bar_time": "2026-12-02 20:40:00",
+  "last_price": 80692000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 20:40:23",
+  "updated_at": "2026-12-02 20:45:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80617000,
-    "ETH": 2256000,
-    "SOL": 97500.0,
-    "XRP": 1267.0
+    "BTC": 80692000,
+    "ETH": 2258000,
+    "SOL": 97400.0,
+    "XRP": 1268.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 20:35:00",
-    "ETH": "2026-12-02 20:35:00",
-    "SOL": "2026-12-02 20:35:00",
-    "XRP": "2026-12-02 20:35:00"
+    "BTC": "2026-12-02 20:40:00",
+    "ETH": "2026-12-02 20:40:00",
+    "SOL": "2026-12-02 20:40:00",
+    "XRP": "2026-12-02 20:40:00"
   },
   "independent_clusters": 51,
   "stop_decomp": {
@@ -115,7 +115,7 @@
     "source": "feeds",
     "schedule": "OK",
     "breaking": "OK",
-    "last_success_schedule": "2026-12-02 14:45:20",
+    "last_success_schedule": "2026-12-02 20:45:20",
     "last_success_breaking": "2026-12-02 20:30:21",
     "upcoming": [
       {
@@ -140,7 +140,7 @@
         "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
       }
     ],
-    "last_attempt_schedule": "2026-12-02 14:45:20",
+    "last_attempt_schedule": "2026-12-02 20:45:20",
     "last_attempt_breaking": "2026-12-02 20:30:21",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
@@ -150,7 +150,7 @@
     "sources": {
       "ff_thisweek": {
         "ok": true,
-        "last_success": "2026-12-02 14:45:20",
+        "last_success": "2026-12-02 20:45:20",
         "count": 8,
         "error": null,
         "optional": false
