@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4172
   },
-  "last_bar_time": "2026-12-03 01:30:00",
-  "last_price": 80311000,
+  "last_bar_time": "2026-12-03 01:35:00",
+  "last_price": 80219000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-03 01:35:23",
+  "updated_at": "2026-12-03 01:40:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80311000,
-    "ETH": 2243000,
-    "SOL": 97050.0,
+    "BTC": 80219000,
+    "ETH": 2240000,
+    "SOL": 96950.0,
     "XRP": 1259.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-03 01:30:00",
-    "ETH": "2026-12-03 01:30:00",
-    "SOL": "2026-12-03 01:30:00",
-    "XRP": "2026-12-03 01:30:00"
+    "BTC": "2026-12-03 01:35:00",
+    "ETH": "2026-12-03 01:35:00",
+    "SOL": "2026-12-03 01:35:00",
+    "XRP": "2026-12-03 01:35:00"
   },
   "independent_clusters": 53,
   "stop_decomp": {
@@ -118,13 +118,6 @@
     "last_success_schedule": "2026-12-02 20:45:20",
     "last_success_breaking": "2026-12-03 01:10:21",
     "upcoming": [
-      {
-        "time": "2026-12-03 00:40:00",
-        "name": "[돌발] 해킹/익스플로잇 (ETH): EXCLUSIVE: How THORChain reopened Ether trading af",
-        "importance": "medium",
-        "coins": "ETH",
-        "source": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
       {
         "time": "2026-12-04 00:00:00",
         "name": "[일정] ISM Services PMI (USD)",
