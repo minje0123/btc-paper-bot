@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4228
   },
-  "last_bar_time": "2026-12-02 23:05:00",
-  "last_price": 80235000,
+  "last_bar_time": "2026-12-02 23:10:00",
+  "last_price": 80096000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 23:10:26",
+  "updated_at": "2026-12-02 23:15:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80235000,
-    "ETH": 2250000,
-    "SOL": 97150.0,
-    "XRP": 1263.0
+    "BTC": 80096000,
+    "ETH": 2239000,
+    "SOL": 97000.0,
+    "XRP": 1261.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 23:05:00",
-    "ETH": "2026-12-02 23:05:00",
-    "SOL": "2026-12-02 23:05:00",
-    "XRP": "2026-12-02 23:05:00"
+    "BTC": "2026-12-02 23:10:00",
+    "ETH": "2026-12-02 23:10:00",
+    "SOL": "2026-12-02 23:10:00",
+    "XRP": "2026-12-02 23:10:00"
   },
   "independent_clusters": 51,
   "stop_decomp": {
@@ -200,20 +200,20 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-02 16:30:21",
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "decided_at": "2026-12-02 23:15:21",
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
       "effective_at": null,
       "window_end": null,
       "rules_version": "news_rules_v1.0",
-      "diff": "기존만 차단"
+      "diff": "둘 다 차단 없음"
     },
     "holds_active": 0
   }

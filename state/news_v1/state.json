@@ -433,13 +433,13 @@
    "fails": 3
   },
   "6f4682fc82bd": {
-   "status": "queued",
-   "fails": 2
+   "status": "failed",
+   "fails": 3
   }
  },
  "extractor": {
-  "queue": 1,
-  "last_attempt": "2026-12-02 23:10:20",
+  "queue": 0,
+  "last_attempt": "2026-12-02 23:15:21",
   "state": "FAIL",
   "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "backoff_until": "2026-11-27 14:35:20",
@@ -497,17 +497,17 @@
    }
   }
  },
- "elapsed_s": 3.7,
+ "elapsed_s": 1.92,
  "note": "news_v1 기록 전용 파이프라인 상태(봇이 갱신). 본 장부·baseline·v4 뉴스 정책과 무관. collector=뉴스 수집기, extractor=Gemini 사실 추출 — 두 실패는 따로 기록.",
  "last_decision": {
-  "decided_at": "2026-12-02 16:30:21",
-  "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+  "decided_at": "2026-12-02 23:15:21",
+  "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
   "decision": "EXTRACTOR_FAILED",
   "rows": null,
   "targets": null,
   "effective_at": null,
   "window_end": null,
   "rules_version": "news_rules_v1.0",
-  "diff": "기존만 차단"
+  "diff": "둘 다 차단 없음"
  }
 }
