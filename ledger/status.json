@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4191
   },
-  "last_bar_time": "2026-12-03 02:15:00",
-  "last_price": 80054000,
+  "last_bar_time": "2026-12-03 02:20:00",
+  "last_price": 80060000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-03 02:20:25",
+  "updated_at": "2026-12-03 02:25:29",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80054000,
-    "ETH": 2243000,
+    "BTC": 80060000,
+    "ETH": 2240000,
     "SOL": 97250.0,
-    "XRP": 1260.0
+    "XRP": 1259.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-03 02:15:00",
-    "ETH": "2026-12-03 02:15:00",
-    "SOL": "2026-12-03 02:15:00",
-    "XRP": "2026-12-03 02:15:00"
+    "BTC": "2026-12-03 02:20:00",
+    "ETH": "2026-12-03 02:20:00",
+    "SOL": "2026-12-03 02:20:00",
+    "XRP": "2026-12-03 02:20:00"
   },
   "independent_clusters": 54,
   "stop_decomp": {
@@ -200,13 +200,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-03 00:45:21",
-      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "decided_at": "2026-12-03 02:25:21",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
