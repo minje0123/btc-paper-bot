@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4228
   },
-  "last_bar_time": "2026-12-02 23:00:00",
-  "last_price": 80379000,
+  "last_bar_time": "2026-12-02 23:05:00",
+  "last_price": 80235000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-02 23:05:38",
+  "updated_at": "2026-12-02 23:10:26",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 80379000,
-    "ETH": 2253000,
-    "SOL": 97500.0,
-    "XRP": 1266.0
+    "BTC": 80235000,
+    "ETH": 2250000,
+    "SOL": 97150.0,
+    "XRP": 1263.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-02 23:00:00",
-    "ETH": "2026-12-02 23:00:00",
-    "SOL": "2026-12-02 23:00:00",
-    "XRP": "2026-12-02 23:00:00"
+    "BTC": "2026-12-02 23:05:00",
+    "ETH": "2026-12-02 23:05:00",
+    "SOL": "2026-12-02 23:05:00",
+    "XRP": "2026-12-02 23:05:00"
   },
   "independent_clusters": 51,
   "stop_decomp": {
@@ -199,7 +199,7 @@
     "extractor": {
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
-      "last_error": "TimeoutError: The read operation timed out",
+      "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "queue": 1,
       "backoff_until": "2026-11-27 14:35:20"
     },
