@@ -439,12 +439,12 @@
   },
   "25d418a2b9a3": {
    "status": "queued",
-   "fails": 1
+   "fails": 2
   }
  },
  "extractor": {
   "queue": 1,
-  "last_attempt": "2026-12-03 00:35:21",
+  "last_attempt": "2026-12-03 00:40:21",
   "state": "FAIL",
   "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "backoff_until": "2026-11-27 14:35:20",
@@ -502,7 +502,7 @@
    }
   }
  },
- "elapsed_s": 13.12,
+ "elapsed_s": 3.84,
  "note": "news_v1 기록 전용 파이프라인 상태(봇이 갱신). 본 장부·baseline·v4 뉴스 정책과 무관. collector=뉴스 수집기, extractor=Gemini 사실 추출 — 두 실패는 따로 기록.",
  "last_decision": {
   "decided_at": "2026-12-02 23:15:21",
