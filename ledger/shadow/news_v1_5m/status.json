@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 21:45:00",
+      "last_bar_time": "2026-12-03 21:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 17022,
@@ -53,7 +53,7 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 894503,
-      "equity": 895543,
+      "equity": 896330,
       "realized_pnl": -105497,
       "withdrawn_total": 0,
       "trades_count": 65,
@@ -79,13 +79,13 @@
         "risk_money": 4473,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 2064000,
-        "unrealized_pnl": 1041,
+        "last_price": 2061000,
+        "unrealized_pnl": 1828,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 21:45:00",
+      "last_bar_time": "2026-12-03 21:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 17974,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 21:45:00",
+      "last_bar_time": "2026-12-03 21:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 17505,
@@ -133,7 +133,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 21:45:00",
+      "last_bar_time": "2026-12-03 21:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -952,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 21:50:41",
+  "updated_at": "2026-12-03 21:55:30",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 216,
@@ -172,7 +172,7 @@
     "extractor": {
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
-      "last_error": "TimeoutError: The read operation timed out",
+      "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "queue": 1,
       "backoff_until": "2026-11-27 14:35:20"
     },
