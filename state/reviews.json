@@ -1193,10 +1193,9 @@
       "at": "2026-12-03 18:45:20"
     },
     "ETH-202612031820S": {
-      "text": "",
-      "fails": 1,
-      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: TimeoutError: Th",
-      "at": "2026-12-03 19:00:21"
+      "text": "상위 1시간 봉과 15분 봉의 하락 방향에 맞춰 스윙 레벨과 오더블록에서 숏 포지션을 진입한 덕분에, 추세 연장 구간에서 목표가 도달과 거래량 급증에 따른 신속한 익절로 1.24R의 수익을 거둘 수 있었습니다. 다음에는 MFE 1.95R를 기록했음에도 반익절 이후 거래량 급증 시 전량 청산하는 과정에서 잔여 물량의 최대 수익 구간 활용도를 점검해 볼 필요가 있습니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-03 19:05:21"
     }
   },
   "model": "gemini-flash-lite-latest",
