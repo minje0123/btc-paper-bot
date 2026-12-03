@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 265,
-  "win_rate": 40.0,
-  "avg_R": -0.374,
-  "sum_R": -99.061,
+  "trades_count": 266,
+  "win_rate": 39.8,
+  "avg_R": -0.377,
+  "sum_R": -100.318,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 00:55:00",
+      "last_bar_time": "2026-12-04 01:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 2732,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 00:55:00",
+      "last_bar_time": "2026-12-04 01:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -76,43 +76,23 @@
     "XRP": {
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
-      "balance": 795426,
-      "equity": 792497,
-      "realized_pnl": -204574,
+      "balance": 789770,
+      "equity": 789770,
+      "realized_pnl": -210230,
       "withdrawn_total": 0,
-      "trades_count": 74,
-      "win_rate": 37.8,
-      "avg_R": -0.547,
-      "sum_R": -40.446,
-      "max_drawdown_pct": 21.29,
-      "has_position": true,
-      "position": {
-        "id": "202612040040S",
-        "side": "숏",
-        "setup": "구간",
-        "grade": "B",
-        "entry_time": "2026-12-04 00:40:00",
-        "entry": 1207,
-        "stop": 1216,
-        "stop0": 1216,
-        "t1": 1196,
-        "next_target": null,
-        "qty": 522.7908,
-        "qty_open": 522.7908,
-        "leverage": 0.79,
-        "risk_money": 3977,
-        "t1_done": false,
-        "realized_part": 0,
-        "last_price": 1212,
-        "unrealized_pnl": -2929,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "trades_count": 75,
+      "win_rate": 37.3,
+      "avg_R": -0.556,
+      "sum_R": -41.703,
+      "max_drawdown_pct": 21.44,
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 00:55:00",
+      "last_bar_time": "2026-12-04 01:00:00",
       "today": {
         "date": "2026-12-04",
-        "realized_pnl": -11344,
+        "realized_pnl": -17000,
         "no_new_entries": false,
         "reason": null
       }
@@ -133,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 00:55:00",
+      "last_bar_time": "2026-12-04 01:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 4161,
@@ -142,20 +122,20 @@
       }
     }
   },
-  "updated_at": "2026-12-04 01:00:24",
+  "updated_at": "2026-12-04 01:05:23",
   "events_source": "news_v1",
   "blocked_signals": 5,
-  "independent_clusters": 223,
+  "independent_clusters": 224,
   "stop_decomp": {
     "plan_R": -1.0,
     "gap_R": -0.0013,
-    "slip_R": -0.0709,
-    "fee_entry_R": -0.0924,
-    "fee_exit_R": -0.0925,
+    "slip_R": -0.0712,
+    "fee_entry_R": -0.0923,
+    "fee_exit_R": -0.0924,
     "sum_R": -1.2571,
     "R": -1.2571,
-    "risk_ratio": 1.0559,
-    "n": 155
+    "risk_ratio": 1.0563,
+    "n": 156
   },
   "r_definition": "R = 거래 손익(수수료 포함) ÷ (수량 × |진입 체결가 − 최초 손절가|)",
   "news_v1": {
@@ -166,7 +146,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-04 00:30:21",
+      "last_success": "2026-12-04 01:05:20",
       "error": null
     },
     "extractor": {
@@ -348,7 +328,7 @@
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
     "sum_d": 1.065,
-    "n_d": 267,
+    "n_d": 268,
     "definition": "d = 필터 R − 무필터 R (같은 신호 ID, 막힌 신호 필터 R = 0). 계좌 경로 차이는 두 장부 status 로 비교",
     "baseline": "baseline_v141_5m",
     "filter_pairs_csv": "research/news/filter_pairs.csv",
