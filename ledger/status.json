@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4315
   },
-  "last_bar_time": "2026-12-03 23:00:00",
-  "last_price": 72230000,
+  "last_bar_time": "2026-12-03 23:05:00",
+  "last_price": 72800000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-03 23:05:25",
+  "updated_at": "2026-12-03 23:10:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 72230000,
-    "ETH": 2130000,
-    "SOL": 90250.0,
-    "XRP": 1193.0
+    "BTC": 72800000,
+    "ETH": 2145000,
+    "SOL": 90950.0,
+    "XRP": 1204.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-03 23:00:00",
-    "ETH": "2026-12-03 23:00:00",
-    "SOL": "2026-12-03 23:00:00",
-    "XRP": "2026-12-03 23:00:00"
+    "BTC": "2026-12-03 23:05:00",
+    "ETH": "2026-12-03 23:05:00",
+    "SOL": "2026-12-03 23:05:00",
+    "XRP": "2026-12-03 23:05:00"
   },
   "independent_clusters": 69,
   "stop_decomp": {
@@ -200,13 +200,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-03 22:00:20",
-      "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+      "decided_at": "2026-12-03 23:10:20",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,

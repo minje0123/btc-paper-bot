@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:00:00",
+      "last_bar_time": "2026-12-03 23:05:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 11731,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:00:00",
+      "last_bar_time": "2026-12-03 23:05:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 12432,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:00:00",
+      "last_bar_time": "2026-12-03 23:05:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 5925,
@@ -113,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:00:00",
+      "last_bar_time": "2026-12-03 23:05:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -6041,
@@ -122,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 23:05:26",
+  "updated_at": "2026-12-03 23:10:26",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 219,
@@ -153,13 +153,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-03 22:00:20",
-      "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+      "decided_at": "2026-12-03 23:10:20",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
@@ -170,6 +170,21 @@
     },
     "holds_active": 0,
     "recent": [
+      {
+        "decided_at": "2026-12-03 23:10:20",
+        "title": "Lido expands into lending with checks for stolen crypto collateral",
+        "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+        "legacy": "추가 안 됨 (규칙 해당 없음)",
+        "decision": "EXTRACTOR_FAILED",
+        "rows": "",
+        "targets": "",
+        "window": "",
+        "evidence": "",
+        "rules_version": "news_rules_v1.0",
+        "diff": "둘 다 차단 없음",
+        "event_type": "",
+        "confirmation": ""
+      },
       {
         "decided_at": "2026-12-03 22:00:20",
         "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
@@ -295,21 +310,6 @@
         "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
         "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
         "legacy": "high BTC 12-02 16:25~18:25 (규칙 high:BTC:hack)",
-        "decision": "EXTRACTOR_FAILED",
-        "rows": "",
-        "targets": "",
-        "window": "",
-        "evidence": "",
-        "rules_version": "news_rules_v1.0",
-        "diff": "기존만 차단",
-        "event_type": "",
-        "confirmation": ""
-      },
-      {
-        "decided_at": "2026-12-02 04:30:21",
-        "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-        "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-        "legacy": "high BTC 12-02 04:25~06:25 (규칙 high:BTC:hack)",
         "decision": "EXTRACTOR_FAILED",
         "rows": "",
         "targets": "",
