@@ -1261,10 +1261,16 @@
       "text": "높은 변동성과 거시 경제 지표 발표를 앞둔 불리한 상위 추세 속에서도, 구간 직전의 가짜 이탈을 노린 셋업이 적중하여 빠른 반등을 이끌어냈습니다. 짧은 보유 시간 동안 분할 익절 원칙을 지켜 수익을 확정했으나, 1시간 하락 추세에서의 역추세 진입이었던 만큼 다음에는 상위 프레임 방향성과의 정합성을 더 신중히 살펴야 합니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-04 00:30:21"
+    },
+    "202612040020S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporar",
+      "at": "2026-12-04 00:35:21"
     }
   },
   "model": "gemini-flash-lite-latest",
   "note": "Gemini 복기 해설 캐시(거래 ID 키). 공부용 — 매매 판단에 쓰지 않음. 한 번 받은 거래는 다시 부르지 않음.",
-  "backoff_until": "2026-11-27 14:35:20",
-  "backoff_reason": "news_v1: HTTP 429 RESOURCE_EXHAUSTED You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  "backoff_until": "2026-12-05 00:35:21",
+  "backoff_reason": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 429 RESOURCE_EXHAUSTED You exceeded your current quota, please check your plan and billing details. For"
 }
