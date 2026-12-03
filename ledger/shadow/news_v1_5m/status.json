@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 16:05:00",
+      "last_bar_time": "2026-12-03 16:10:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -2410,
@@ -85,7 +85,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 16:05:00",
+      "last_bar_time": "2026-12-03 16:10:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 3839,
@@ -97,7 +97,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 808458,
-      "equity": 811004,
+      "equity": 809970,
       "realized_pnl": -191542,
       "withdrawn_total": 0,
       "trades_count": 67,
@@ -123,13 +123,13 @@
         "risk_money": 4031,
         "t1_done": true,
         "realized_part": 2257,
-        "last_price": 1219,
-        "unrealized_pnl": 2545,
+        "last_price": 1222,
+        "unrealized_pnl": 1512,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
-      "pending_close": null,
-      "last_bar_time": "2026-12-03 16:05:00",
+      "pending_close": "반대 장악형",
+      "last_bar_time": "2026-12-03 16:10:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 7613,
@@ -153,7 +153,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 16:05:00",
+      "last_bar_time": "2026-12-03 16:10:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 0,
@@ -162,7 +162,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 16:10:24",
+  "updated_at": "2026-12-03 16:15:24",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 207,
@@ -186,7 +186,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-03 15:45:20",
+      "last_success": "2026-12-03 16:15:20",
       "error": null
     },
     "extractor": {
