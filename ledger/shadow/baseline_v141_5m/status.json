@@ -41,10 +41,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:55:00",
+      "last_bar_time": "2026-12-04 00:00:00",
       "today": {
-        "date": "2026-12-03",
-        "realized_pnl": 6355,
+        "date": "2026-12-04",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -65,10 +65,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:55:00",
+      "last_bar_time": "2026-12-04 00:00:00",
       "today": {
-        "date": "2026-12-03",
-        "realized_pnl": 12432,
+        "date": "2026-12-04",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -89,10 +89,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:55:00",
+      "last_bar_time": "2026-12-04 00:00:00",
       "today": {
-        "date": "2026-12-03",
-        "realized_pnl": 5832,
+        "date": "2026-12-04",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -111,18 +111,25 @@
       "max_drawdown_pct": 14.94,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "C",
+        "grade": "",
+        "signal_time": "2026-12-04 00:00:00",
+        "stop": 89755.1,
+        "t1": 91200.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-03 23:55:00",
+      "last_bar_time": "2026-12-04 00:00:00",
       "today": {
-        "date": "2026-12-03",
-        "realized_pnl": -6041,
+        "date": "2026-12-04",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-12-04 00:00:34",
+  "updated_at": "2026-12-04 00:05:27",
   "independent_clusters": 222,
   "stop_decomp": {
     "plan_R": -1.0,

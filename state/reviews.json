@@ -1248,10 +1248,9 @@
       "at": "2026-12-03 23:05:20"
     },
     "202612032350S": {
-      "text": "",
-      "fails": 1,
-      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: HTTP 503 UNAVAIL",
-      "at": "2026-12-04 00:00:21"
+      "text": "진입 직전 극단적인 변동성 상황에서 대규모 청산 이벤트가 겹치며 포지션이 즉시 역행하여 손절되었습니다. 다음에는 주요 일정 전후의 변동성 급등 구간에서 리스크를 더 엄격히 관리할 점을 살펴야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-04 00:05:21"
     }
   },
   "model": "gemini-flash-lite-latest",
