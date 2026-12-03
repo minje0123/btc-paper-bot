@@ -39,9 +39,16 @@
       "max_drawdown_pct": 7.31,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-03 18:15:00",
+        "stop": 76214188.04999998,
+        "t1": 74896217.92500003
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:10:00",
+      "last_bar_time": "2026-12-03 18:15:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -2410,
@@ -63,9 +70,16 @@
       "max_drawdown_pct": 12.7,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-03 18:15:00",
+        "stop": 2145072.0,
+        "t1": 2087392.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:10:00",
+      "last_bar_time": "2026-12-03 18:15:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 8373,
@@ -89,7 +103,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:10:00",
+      "last_bar_time": "2026-12-03 18:15:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 8570,
@@ -113,7 +127,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:10:00",
+      "last_bar_time": "2026-12-03 18:15:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -10087,
@@ -122,7 +136,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 18:15:26",
+  "updated_at": "2026-12-03 18:20:23",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 211,
@@ -323,7 +337,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 253,
+    "signals": 255,
     "blocked": 5,
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
