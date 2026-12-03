@@ -1258,10 +1258,9 @@
       "at": "2026-12-04 00:15:20"
     },
     "SOL-202612040005L": {
-      "text": "",
-      "fails": 1,
-      "last_error": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporar",
-      "at": "2026-12-04 00:25:20"
+      "text": "높은 변동성과 거시 경제 지표 발표를 앞둔 불리한 상위 추세 속에서도, 구간 직전의 가짜 이탈을 노린 셋업이 적중하여 빠른 반등을 이끌어냈습니다. 짧은 보유 시간 동안 분할 익절 원칙을 지켜 수익을 확정했으나, 1시간 하락 추세에서의 역추세 진입이었던 만큼 다음에는 상위 프레임 방향성과의 정합성을 더 신중히 살펴야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-04 00:30:21"
     }
   },
   "model": "gemini-flash-lite-latest",
