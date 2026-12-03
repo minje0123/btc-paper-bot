@@ -26,7 +26,19 @@
   "max_drawdown_pct": 16.99,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-XRP",
+    "coin": "XRP",
+    "side": "숏",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-04 00:35:00",
+    "signal_close": 1208.0,
+    "stop": 1215.6075,
+    "t1": 1196.0,
+    "qty": 560.4806,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-04",
@@ -47,15 +59,12 @@
     "next_size_mode": "보통",
     "next_risk_won": 4264
   },
-  "last_bar_time": "2026-12-04 00:30:00",
-  "last_price": 74000000,
+  "last_bar_time": "2026-12-04 00:35:00",
+  "last_price": 73520000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 00:36:19",
-  "warnings": [
-    "Gemini 복기 해설 실패(202612040020S): gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high deman",
-    "Gemini 복기 해설: 429/할당량 오류 → 12-05 00:35 까지 해설 호출 쉼"
-  ],
+  "updated_at": "2026-12-04 00:40:23",
+  "warnings": [],
   "markets": [
     "BTC",
     "ETH",
@@ -64,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 4264,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-XRP",
+      "coin": "XRP",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-04 00:35:00",
+      "signal_close": 1208.0,
+      "stop": 1215.6075,
+      "t1": 1196.0,
+      "qty": 560.4806,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 4264,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 74000000,
-    "ETH": 2183000,
-    "SOL": 91950.0,
-    "XRP": 1214.0
+    "BTC": 73520000,
+    "ETH": 2172000,
+    "SOL": 91600.0,
+    "XRP": 1208.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 00:30:00",
-    "ETH": "2026-12-04 00:30:00",
-    "SOL": "2026-12-04 00:30:00",
-    "XRP": "2026-12-04 00:30:00"
+    "BTC": "2026-12-04 00:35:00",
+    "ETH": "2026-12-04 00:35:00",
+    "SOL": "2026-12-04 00:35:00",
+    "XRP": "2026-12-04 00:35:00"
   },
   "independent_clusters": 73,
   "stop_decomp": {
