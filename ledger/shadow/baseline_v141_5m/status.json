@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 245,
-  "win_rate": 38.4,
-  "avg_R": -0.423,
-  "sum_R": -103.664,
+  "trades_count": 246,
+  "win_rate": 38.6,
+  "avg_R": -0.416,
+  "sum_R": -102.458,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 14:25:00",
+      "last_bar_time": "2026-12-03 14:30:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -2431,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 14:25:00",
+      "last_bar_time": "2026-12-03 14:30:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 3839,
@@ -76,43 +76,23 @@
     "XRP": {
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
-      "balance": 790078,
-      "equity": 794066,
-      "realized_pnl": -209922,
+      "balance": 793501,
+      "equity": 793501,
+      "realized_pnl": -206499,
       "withdrawn_total": 0,
-      "trades_count": 67,
-      "win_rate": 34.3,
-      "avg_R": -0.629,
-      "sum_R": -42.155,
+      "trades_count": 68,
+      "win_rate": 35.3,
+      "avg_R": -0.602,
+      "sum_R": -40.949,
       "max_drawdown_pct": 22.7,
-      "has_position": true,
-      "position": {
-        "id": "202612031415S",
-        "side": "숏",
-        "setup": "구간",
-        "grade": "A",
-        "entry_time": "2026-12-03 14:15:00",
-        "entry": 1237,
-        "stop": 1237,
-        "stop0": 1244,
-        "t1": 1230,
-        "next_target": null,
-        "qty": 700.7969,
-        "qty_open": 350.3985,
-        "leverage": 1.1,
-        "risk_money": 3940,
-        "t1_done": true,
-        "realized_part": 2172,
-        "last_price": 1225,
-        "unrealized_pnl": 3988,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
-      "pending_close": "거래량 급증",
-      "last_bar_time": "2026-12-03 14:25:00",
+      "pending_close": null,
+      "last_bar_time": "2026-12-03 14:30:00",
       "today": {
         "date": "2026-12-03",
-        "realized_pnl": 1849,
+        "realized_pnl": 5272,
         "no_new_entries": false,
         "reason": null
       }
@@ -133,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 14:25:00",
+      "last_bar_time": "2026-12-03 14:30:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 0,
@@ -142,8 +122,8 @@
       }
     }
   },
-  "updated_at": "2026-12-03 14:30:24",
-  "independent_clusters": 208,
+  "updated_at": "2026-12-03 14:35:24",
+  "independent_clusters": 209,
   "stop_decomp": {
     "plan_R": -1.0,
     "gap_R": -0.0014,
