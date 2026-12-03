@@ -26,7 +26,19 @@
   "max_drawdown_pct": 20.58,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "롱",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-04 08:45:00",
+    "signal_close": 72330000,
+    "stop": 72032825,
+    "t1": 72999000,
+    "qty": 0.0135,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-04",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4035
   },
-  "last_bar_time": "2026-12-04 08:40:00",
-  "last_price": 72158000,
+  "last_bar_time": "2026-12-04 08:45:00",
+  "last_price": 72330000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 08:45:23",
+  "updated_at": "2026-12-04 08:50:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 4035,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-04 08:45:00",
+      "signal_close": 72330000,
+      "stop": 72032825,
+      "t1": 72999000,
+      "qty": 0.0135,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 4035,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 72158000,
+    "BTC": 72330000,
     "ETH": 2203000,
-    "SOL": 93800.0,
+    "SOL": 94000.0,
     "XRP": 1162.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 08:40:00",
-    "ETH": "2026-12-04 08:40:00",
-    "SOL": "2026-12-04 08:40:00",
-    "XRP": "2026-12-04 08:40:00"
+    "BTC": "2026-12-04 08:45:00",
+    "ETH": "2026-12-04 08:45:00",
+    "SOL": "2026-12-04 08:45:00",
+    "XRP": "2026-12-04 08:45:00"
   },
   "independent_clusters": 83,
   "stop_decomp": {
