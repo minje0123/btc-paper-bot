@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 17:45:00",
+      "last_bar_time": "2026-12-03 17:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -2410,
@@ -53,7 +53,7 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 882810,
-      "equity": 884733,
+      "equity": 884996,
       "realized_pnl": -117190,
       "withdrawn_total": 0,
       "trades_count": 62,
@@ -79,13 +79,13 @@
         "risk_money": 4402,
         "t1_done": true,
         "realized_part": 2443,
-        "last_price": 2138000,
-        "unrealized_pnl": 1922,
+        "last_price": 2135000,
+        "unrealized_pnl": 2185,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 17:45:00",
+      "last_bar_time": "2026-12-03 17:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 6282,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 17:45:00",
+      "last_bar_time": "2026-12-03 17:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 8570,
@@ -133,7 +133,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 17:45:00",
+      "last_bar_time": "2026-12-03 17:50:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": -5277,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 17:50:38",
+  "updated_at": "2026-12-03 17:55:28",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 209,
@@ -173,13 +173,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-11-27 14:35:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-03 08:45:20",
-      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "decided_at": "2026-12-03 17:55:20",
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
@@ -190,6 +190,21 @@
     },
     "holds_active": 0,
     "recent": [
+      {
+        "decided_at": "2026-12-03 17:55:20",
+        "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "legacy": "medium BTC 12-03 17:50~19:20 (규칙 medium:BTC:liquidation)",
+        "decision": "EXTRACTOR_FAILED",
+        "rows": "",
+        "targets": "",
+        "window": "",
+        "evidence": "",
+        "rules_version": "news_rules_v1.0",
+        "diff": "둘 다 차단 없음",
+        "event_type": "",
+        "confirmation": ""
+      },
       {
         "decided_at": "2026-12-03 08:45:20",
         "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
@@ -314,21 +329,6 @@
         "decided_at": "2026-12-01 23:00:20",
         "title": "Judge backs six-week deadline to return crypto from Binance hack",
         "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "legacy": "추가 안 됨 (규칙 해당 없음)",
-        "decision": "EXTRACTOR_FAILED",
-        "rows": "",
-        "targets": "",
-        "window": "",
-        "evidence": "",
-        "rules_version": "news_rules_v1.0",
-        "diff": "둘 다 차단 없음",
-        "event_type": "",
-        "confirmation": ""
-      },
-      {
-        "decided_at": "2026-12-01 19:20:21",
-        "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-        "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "legacy": "추가 안 됨 (규칙 해당 없음)",
         "decision": "EXTRACTOR_FAILED",
         "rows": "",
