@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:30:00",
+      "last_bar_time": "2026-12-03 19:00:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 12687,
@@ -68,7 +68,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:30:00",
+      "last_bar_time": "2026-12-03 19:00:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 4390,
@@ -92,7 +92,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:30:00",
+      "last_bar_time": "2026-12-03 19:00:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 0,
@@ -116,7 +116,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-03 18:30:00",
+      "last_bar_time": "2026-12-03 19:00:00",
       "today": {
         "date": "2026-12-03",
         "realized_pnl": 12389,
@@ -125,7 +125,7 @@
       }
     }
   },
-  "updated_at": "2026-12-03 19:25:24",
+  "updated_at": "2026-12-03 19:30:23",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
