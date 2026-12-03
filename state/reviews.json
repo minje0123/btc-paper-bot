@@ -1256,6 +1256,12 @@
       "text": "진입 직전 ATR 백분위가 92로 변동성이 극도로 높은 상태에서 USD 일정과 맞물려 즉시 역행이 발생하며 손절로 이어졌습니다. 다음에는 주요 경제 지표 발표 임박 시점의 변동성 확대 국면을 피하거나 리스크 관리를 더욱 엄격히 해야 합니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-04 00:15:20"
+    },
+    "SOL-202612040005L": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporar",
+      "at": "2026-12-04 00:25:20"
     }
   },
   "model": "gemini-flash-lite-latest",
