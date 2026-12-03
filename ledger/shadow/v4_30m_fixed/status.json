@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 01:00:00",
+      "last_bar_time": "2026-12-04 01:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -68,7 +68,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 01:00:00",
+      "last_bar_time": "2026-12-04 01:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -80,7 +80,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 961216,
-      "equity": 961216,
+      "equity": 966718,
       "realized_pnl": -38784,
       "withdrawn_total": 0,
       "trades_count": 21,
@@ -88,18 +88,31 @@
       "avg_R": -0.311,
       "sum_R": -6.524,
       "max_drawdown_pct": 5.26,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202612040130S",
         "side": "숏",
         "setup": "구간",
         "grade": "B",
-        "signal_time": "2026-12-04 01:00:00",
-        "stop": 1219.8276089999997,
-        "t1": 1192.7585865000005
+        "entry_time": "2026-12-04 01:30:00",
+        "entry": 1208,
+        "stop": 1220,
+        "stop0": 1220,
+        "t1": 1193,
+        "next_target": null,
+        "qty": 443.8725,
+        "qty_open": 443.8725,
+        "leverage": 0.56,
+        "risk_money": 4806,
+        "t1_done": false,
+        "realized_part": 0,
+        "last_price": 1195,
+        "unrealized_pnl": 5502,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 01:00:00",
+      "last_bar_time": "2026-12-04 01:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -123,7 +136,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 01:00:00",
+      "last_bar_time": "2026-12-04 01:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -132,7 +145,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 01:55:23",
+  "updated_at": "2026-12-04 02:00:24",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
