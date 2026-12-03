@@ -1246,6 +1246,12 @@
       "text": "상위 타임프레임과 보조지표의 하락 방향에 맞춰 저항 구간에서 숏 포지션을 진입했으나, 중요한 미국 경제지표 발표 직전의 변동성을 이기지 못하고 진입 직후 곧바로 역방향으로 튀어 올라 손절되었습니다. 다음에는 대형 이벤트 발표 직전의 높은 변동성 구간을 피하거나, 지표 앞뒤 시간대의 가격 노이즈를 고려하여 진입 타이밍을 더 엄격히 통제해야 합니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-03 23:05:20"
+    },
+    "202612032350S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: HTTP 503 UNAVAIL",
+      "at": "2026-12-04 00:00:21"
     }
   },
   "model": "gemini-flash-lite-latest",
