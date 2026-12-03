@@ -50,8 +50,8 @@
   "last_bar_time": "2026-12-04 02:05:00",
   "last_price": 73448000,
   "data_source": "upbit",
-  "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 02:10:23",
+  "data_source_this_run": null,
+  "updated_at": "2026-12-04 02:10:42",
   "warnings": [],
   "markets": [
     "BTC",
