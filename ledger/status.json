@@ -26,7 +26,19 @@
   "max_drawdown_pct": 22.96,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "숏",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-05 05:35:00",
+    "signal_close": 66714000,
+    "stop": 67283625,
+    "t1": 65859562,
+    "qty": 0.0069,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-05",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3987
   },
-  "last_bar_time": "2026-12-05 05:30:00",
-  "last_price": 66767000,
+  "last_bar_time": "2026-12-05 05:35:00",
+  "last_price": 66714000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 05:35:22",
+  "updated_at": "2026-12-05 05:40:26",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,68 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 3,
+  "open_risk_won": 11960,
+  "open_risk_pct": 1.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-05 05:35:00",
+      "signal_close": 66714000,
+      "stop": 67283625,
+      "t1": 65859562,
+      "qty": 0.0069,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3987,
+      "risk_cut": false
+    },
+    {
+      "market": "KRW-SOL",
+      "coin": "SOL",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-05 05:35:00",
+      "signal_close": 85000.0,
+      "stop": 85427.9926,
+      "t1": 84358.011,
+      "qty": 9.3148,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3987,
+      "risk_cut": false
+    },
+    {
+      "market": "KRW-XRP",
+      "coin": "XRP",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-05 05:35:00",
+      "signal_close": 1063.0,
+      "stop": 1072.536,
+      "t1": 1048.696,
+      "qty": 418.0682,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3987,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 66767000,
-    "ETH": 2115000,
-    "SOL": 84950.0,
-    "XRP": 1065.0
+    "BTC": 66714000,
+    "ETH": 2108000,
+    "SOL": 85000.0,
+    "XRP": 1063.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 05:30:00",
-    "ETH": "2026-12-05 05:30:00",
-    "SOL": "2026-12-05 05:30:00",
-    "XRP": "2026-12-05 05:30:00"
+    "BTC": "2026-12-05 05:35:00",
+    "ETH": "2026-12-05 05:35:00",
+    "SOL": "2026-12-05 05:35:00",
+    "XRP": "2026-12-05 05:35:00"
   },
   "independent_clusters": 106,
   "stop_decomp": {

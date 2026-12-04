@@ -39,9 +39,16 @@
       "max_drawdown_pct": 6.99,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 05:35:00",
+        "stop": 67283625.0,
+        "t1": 65859562.5
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 05:30:00",
+      "last_bar_time": "2026-12-05 05:35:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -65,7 +72,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 05:30:00",
+      "last_bar_time": "2026-12-05 05:35:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -87,9 +94,16 @@
       "max_drawdown_pct": 25.62,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 05:35:00",
+        "stop": 1072.5359999999998,
+        "t1": 1048.6960000000004
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 05:30:00",
+      "last_bar_time": "2026-12-05 05:35:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 11333,
@@ -111,9 +125,16 @@
       "max_drawdown_pct": 16.16,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 05:35:00",
+        "stop": 85427.99264999999,
+        "t1": 84358.01102500001
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 05:30:00",
+      "last_bar_time": "2026-12-05 05:35:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 3018,
@@ -122,7 +143,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 05:35:23",
+  "updated_at": "2026-12-05 05:40:26",
   "independent_clusters": 258,
   "stop_decomp": {
     "plan_R": -1.0,
