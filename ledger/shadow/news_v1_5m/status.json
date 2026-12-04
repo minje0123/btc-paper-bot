@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 19:45:00",
+      "last_bar_time": "2026-12-04 19:50:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 2546,
@@ -63,9 +63,16 @@
       "max_drawdown_pct": 13.89,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-04 19:50:00",
+        "stop": 2145214.0709999995,
+        "t1": 2109000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 19:45:00",
+      "last_bar_time": "2026-12-04 19:50:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -16407,
@@ -76,30 +83,43 @@
     "XRP": {
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
-      "balance": 765341,
-      "equity": 765341,
-      "realized_pnl": -234659,
+      "balance": 768232,
+      "equity": 770516,
+      "realized_pnl": -231768,
       "withdrawn_total": 0,
       "trades_count": 84,
       "win_rate": 36.9,
       "avg_R": -0.565,
       "sum_R": -47.487,
       "max_drawdown_pct": 24.26,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202612041950S",
         "side": "숏",
         "setup": "구간",
         "grade": "A",
-        "signal_time": "2026-12-04 19:45:00",
-        "stop": 1119.5594999999998,
-        "t1": 1107.0
+        "entry_time": "2026-12-04 19:50:00",
+        "entry": 1115,
+        "stop": 1115,
+        "stop0": 1120,
+        "t1": 1107,
+        "next_target": null,
+        "qty": 839.2816,
+        "qty_open": 419.6408,
+        "leverage": 1.22,
+        "risk_money": 3827,
+        "t1_done": true,
+        "realized_part": 2891,
+        "last_price": 1109,
+        "unrealized_pnl": 2284,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 19:45:00",
+      "last_bar_time": "2026-12-04 19:50:00",
       "today": {
         "date": "2026-12-04",
-        "realized_pnl": -41429,
+        "realized_pnl": -38538,
         "no_new_entries": false,
         "reason": null
       }
@@ -120,7 +140,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 19:45:00",
+      "last_bar_time": "2026-12-04 19:50:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -6916,
@@ -129,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 19:50:23",
+  "updated_at": "2026-12-04 19:55:24",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 245,
@@ -153,7 +173,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-04 19:25:20",
+      "last_success": "2026-12-04 19:55:20",
       "error": null
     },
     "extractor": {
@@ -330,7 +350,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 303,
+    "signals": 304,
     "blocked": 5,
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
