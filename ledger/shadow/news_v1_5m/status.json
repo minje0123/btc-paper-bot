@@ -162,7 +162,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 06:30:23",
+  "updated_at": "2026-12-05 06:30:41",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 256,
