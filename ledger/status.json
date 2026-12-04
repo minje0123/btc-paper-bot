@@ -17,9 +17,9 @@
   "total_value": 782645,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 779985,
+  "equity": 780218,
   "realized_pnl": -217355,
-  "unrealized_pnl": -2660,
+  "unrealized_pnl": -2428,
   "trades_count": 130,
   "win_rate": 40.8,
   "avg_R": -0.35,
@@ -48,19 +48,7 @@
     "unrealized_pnl": -2660,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
-  "pending_entry": {
-    "market": "KRW-XRP",
-    "coin": "XRP",
-    "side": "숏",
-    "setup": "구간",
-    "grade": "B",
-    "signal_time": "2026-12-05 01:10:00",
-    "signal_close": 1102.0,
-    "stop": 1109.5545,
-    "t1": 1094.0,
-    "qty": 517.9993,
-    "note": "다음 봉 시가에 진입 예정"
-  },
+  "pending_entry": null,
   "pending_close": null,
   "today": {
     "date": "2026-12-05",
@@ -81,14 +69,12 @@
     "next_size_mode": "보통",
     "next_risk_won": 3913
   },
-  "last_bar_time": "2026-12-05 01:10:00",
-  "last_price": 70085000,
+  "last_bar_time": "2026-12-05 01:15:00",
+  "last_price": 69989000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 01:15:44",
-  "warnings": [
-    "Gemini 복기 해설: 429/할당량 오류 → 12-06 01:15 까지 해설 호출 쉼"
-  ],
+  "updated_at": "2026-12-05 01:20:23",
+  "warnings": [],
   "markets": [
     "BTC",
     "ETH",
@@ -124,36 +110,44 @@
       "unrealized_pnl": -2660,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
-    }
-  ],
-  "pending_entries": [
+    },
     {
       "market": "KRW-XRP",
       "coin": "XRP",
+      "id": "XRP-202612050115S",
       "side": "숏",
       "setup": "구간",
       "grade": "B",
-      "signal_time": "2026-12-05 01:10:00",
-      "signal_close": 1102.0,
+      "entry_time": "2026-12-05 01:15:00",
+      "entry": 1103.0,
       "stop": 1109.5545,
+      "stop0": 1109.5545,
       "t1": 1094.0,
+      "next_target": null,
       "qty": 517.9993,
-      "note": "다음 봉 시가에 진입 예정",
+      "qty_open": 517.9993,
+      "leverage": 0.73,
       "risk_money": 3913,
-      "risk_cut": false
+      "t1_done": false,
+      "realized_part": 0,
+      "last_price": 1102.0,
+      "unrealized_pnl": 232,
+      "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
+      "pending_close": null
     }
   ],
+  "pending_entries": [],
   "last_prices": {
-    "BTC": 70085000,
-    "ETH": 2131000,
+    "BTC": 69989000,
+    "ETH": 2133000,
     "SOL": 88150.0,
     "XRP": 1102.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 01:10:00",
-    "ETH": "2026-12-05 01:10:00",
-    "SOL": "2026-12-05 01:10:00",
-    "XRP": "2026-12-05 01:10:00"
+    "BTC": "2026-12-05 01:15:00",
+    "ETH": "2026-12-05 01:15:00",
+    "SOL": "2026-12-05 01:15:00",
+    "XRP": "2026-12-05 01:15:00"
   },
   "independent_clusters": 100,
   "stop_decomp": {
