@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4031
   },
-  "last_bar_time": "2026-12-05 08:40:00",
-  "last_price": 63452000,
+  "last_bar_time": "2026-12-05 08:45:00",
+  "last_price": 62972000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 08:45:24",
+  "updated_at": "2026-12-05 08:50:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 63452000,
-    "ETH": 1980000,
-    "SOL": 80350.0,
-    "XRP": 1017.0
+    "BTC": 62972000,
+    "ETH": 1976000,
+    "SOL": 79900.0,
+    "XRP": 1016.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 08:40:00",
-    "ETH": "2026-12-05 08:40:00",
-    "SOL": "2026-12-05 08:40:00",
-    "XRP": "2026-12-05 08:40:00"
+    "BTC": "2026-12-05 08:45:00",
+    "ETH": "2026-12-05 08:45:00",
+    "SOL": "2026-12-05 08:45:00",
+    "XRP": "2026-12-05 08:45:00"
   },
   "independent_clusters": 109,
   "stop_decomp": {
@@ -105,10 +105,10 @@
     "source": "feeds",
     "schedule": "OK",
     "breaking": "OK",
-    "last_success_schedule": "2026-12-05 02:50:20",
+    "last_success_schedule": "2026-12-05 08:50:21",
     "last_success_breaking": "2026-12-05 08:30:21",
     "upcoming": [],
-    "last_attempt_schedule": "2026-12-05 02:50:20",
+    "last_attempt_schedule": "2026-12-05 08:50:21",
     "last_attempt_breaking": "2026-12-05 08:30:21",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
@@ -118,7 +118,7 @@
     "sources": {
       "ff_thisweek": {
         "ok": true,
-        "last_success": "2026-12-05 02:50:20",
+        "last_success": "2026-12-05 08:50:21",
         "count": 8,
         "error": null,
         "optional": false
