@@ -1367,6 +1367,6 @@
   },
   "model": "gemini-flash-lite-latest",
   "note": "Gemini 복기 해설 캐시(거래 ID 키). 공부용 — 매매 판단에 쓰지 않음. 한 번 받은 거래는 다시 부르지 않음.",
-  "backoff_until": "2026-12-05 00:35:21",
+  "backoff_until": "2026-12-06 01:15:20",
   "backoff_reason": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 429 RESOURCE_EXHAUSTED You exceeded your current quota, please check your plan and billing details. For"
 }

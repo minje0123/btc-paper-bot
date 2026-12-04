@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 01:05:00",
+      "last_bar_time": "2026-12-05 01:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 01:05:00",
+      "last_bar_time": "2026-12-05 01:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -87,9 +87,16 @@
       "max_drawdown_pct": 25.62,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 01:10:00",
+        "stop": 1109.5545,
+        "t1": 1094.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 01:05:00",
+      "last_bar_time": "2026-12-05 01:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -101,7 +108,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 847285,
-      "equity": 844048,
+      "equity": 844405,
       "realized_pnl": -152715,
       "withdrawn_total": 0,
       "trades_count": 89,
@@ -127,13 +134,13 @@
         "risk_money": 4236,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 88200,
-        "unrealized_pnl": -3236,
+        "last_price": 88150,
+        "unrealized_pnl": -2880,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 01:05:00",
+      "last_bar_time": "2026-12-05 01:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -142,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 01:11:34",
+  "updated_at": "2026-12-05 01:15:44",
   "independent_clusters": 252,
   "stop_decomp": {
     "plan_R": -1.0,
