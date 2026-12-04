@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4031
   },
-  "last_bar_time": "2026-12-05 08:15:00",
-  "last_price": 61984000,
+  "last_bar_time": "2026-12-05 08:20:00",
+  "last_price": 62746000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 08:20:23",
+  "updated_at": "2026-12-05 08:25:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 61984000,
-    "ETH": 1970000,
-    "SOL": 78450.0,
-    "XRP": 971.0
+    "BTC": 62746000,
+    "ETH": 1986000,
+    "SOL": 79800.0,
+    "XRP": 995.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 08:15:00",
-    "ETH": "2026-12-05 08:15:00",
-    "SOL": "2026-12-05 08:15:00",
-    "XRP": "2026-12-05 08:15:00"
+    "BTC": "2026-12-05 08:20:00",
+    "ETH": "2026-12-05 08:20:00",
+    "SOL": "2026-12-05 08:20:00",
+    "XRP": "2026-12-05 08:20:00"
   },
   "independent_clusters": 109,
   "stop_decomp": {
