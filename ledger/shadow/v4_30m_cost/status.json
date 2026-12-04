@@ -32,7 +32,7 @@
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
       "balance": 1005263,
-      "equity": 1007459,
+      "equity": 1009566,
       "realized_pnl": 5263,
       "withdrawn_total": 0,
       "trades_count": 5,
@@ -58,13 +58,13 @@
         "risk_money": 5026,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 71502000,
-        "unrealized_pnl": 2195,
+        "last_price": 71072000,
+        "unrealized_pnl": 4302,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:30:00",
+      "last_bar_time": "2026-12-04 11:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -88,7 +88,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:30:00",
+      "last_bar_time": "2026-12-04 11:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -112,7 +112,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:30:00",
+      "last_bar_time": "2026-12-04 11:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -124,7 +124,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 1008410,
-      "equity": 1008778,
+      "equity": 1009254,
       "realized_pnl": 8410,
       "withdrawn_total": 0,
       "trades_count": 4,
@@ -150,13 +150,13 @@
         "risk_money": 5042,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 93450,
-        "unrealized_pnl": 368,
+        "last_price": 93200,
+        "unrealized_pnl": 844,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:30:00",
+      "last_bar_time": "2026-12-04 11:00:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -165,7 +165,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 11:25:23",
+  "updated_at": "2026-12-04 11:30:23",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "B",
