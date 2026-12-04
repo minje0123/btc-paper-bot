@@ -1269,10 +1269,9 @@
       "at": "2026-12-04 00:35:21"
     },
     "202612042305L": {
-      "text": "",
-      "fails": 1,
-      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: TimeoutError: Th",
-      "at": "2026-12-05 00:40:20"
+      "text": "1시간 하락 추세라는 거시적 방향에 역행하여 15분 상승 흐름만 보고 진입했고, 주요 경제 지표 발표를 앞둔 변동성 속에서 진입 직후 곧바로 역행하여 손절로 이어졌습니다. 다음에는 상위 시간대 추세와 주요 일정의 위험성을 철저히 확인하고, 단기 지표만 믿고 성급하게 진입하지 않도록 주의해야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 00:45:20"
     },
     "202612042230L": {
       "text": "1시간 봉이 하락 추세였음에도 15분 상승 방향과 주요 지지 구간의 복합 근거를 활용하여 짧은 보유 시간 동안 유리한 가격 흐름을 포착했기에 승리했습니다. 다음에는 주요 경제지표 발표 전후의 변동성 확대 구간에서 거래량 급증에 따른 청산 판단이 적절했는지와 상위 프레임의 역방향 리스크를 함께 점검해야 합니다.",
@@ -1283,6 +1282,17 @@
       "text": "1시간 상승 추세인 상황에서 하락 숏 포지션으로 진입하고 중요한 경제 지표 발표를 앞두고 있어 가격이 반대 방향으로 튀며 돌파 실패로 -0.47R 손실을 기록했습니다. 다음에는 상위 시간대 추세와 주요 경제 일정의 유무를 철저히 확인하여 역방향 진입과 이벤트 리스크를 피해야 합니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-05 00:40:20"
+    },
+    "XRP-202612042025S": {
+      "text": "상위 타임프레임과 보조 지표 근거로 숏 진입했으나, T1 가격대에 거의 도달한 뒤 강하게 반전하면서 손절가에 도달해 손실로 마감되었습니다. 다음에는 T1 근접 시 가격이 저항을 받고 밀리는지 세심히 관찰하며 수익 실현 타이밍을 유연하게 조정할 필요가 있습니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 00:45:20"
+    },
+    "ETH-202612041955S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: HTTP 503 UNAVAIL",
+      "at": "2026-12-05 00:45:20"
     }
   },
   "model": "gemini-flash-lite-latest",
