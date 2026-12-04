@@ -28,30 +28,43 @@
     "BTC": {
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
-      "balance": 950672,
-      "equity": 950672,
-      "realized_pnl": -49328,
+      "balance": 952431,
+      "equity": 954918,
+      "realized_pnl": -47569,
       "withdrawn_total": 0,
       "trades_count": 50,
       "win_rate": 40.0,
       "avg_R": -0.196,
       "sum_R": -9.788,
       "max_drawdown_pct": 6.99,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202612041640S",
         "side": "숏",
         "setup": "구간",
         "grade": "A",
-        "signal_time": "2026-12-04 16:35:00",
-        "stop": 70235100.0,
-        "t1": 69655000.0
+        "entry_time": "2026-12-04 16:40:00",
+        "entry": 69942000,
+        "stop": 69942000,
+        "stop0": 70235100,
+        "t1": 69655000,
+        "next_target": null,
+        "qty": 0.0162,
+        "qty_open": 0.0081,
+        "leverage": 1.19,
+        "risk_money": 4753,
+        "t1_done": true,
+        "realized_part": 1759,
+        "last_price": 69600000,
+        "unrealized_pnl": 2487,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 16:35:00",
+      "last_bar_time": "2026-12-04 16:40:00",
       "today": {
         "date": "2026-12-04",
-        "realized_pnl": -5641,
+        "realized_pnl": -3881,
         "no_new_entries": false,
         "reason": null
       }
@@ -72,7 +85,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 16:35:00",
+      "last_bar_time": "2026-12-04 16:40:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -17145,
@@ -94,9 +107,16 @@
       "max_drawdown_pct": 25.62,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-04 16:40:00",
+        "stop": 1146.5729999999999,
+        "t1": 1130.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 16:35:00",
+      "last_bar_time": "2026-12-04 16:40:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -43345,
@@ -120,7 +140,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 16:35:00",
+      "last_bar_time": "2026-12-04 16:40:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -8363,
@@ -129,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 16:40:24",
+  "updated_at": "2026-12-04 16:45:24",
   "independent_clusters": 244,
   "stop_decomp": {
     "plan_R": -1.0,
