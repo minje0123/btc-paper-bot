@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 287,
-  "win_rate": 38.7,
-  "avg_R": -0.403,
-  "sum_R": -115.616,
+  "trades_count": 288,
+  "win_rate": 38.9,
+  "avg_R": -0.399,
+  "sum_R": -114.942,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:05:00",
+      "last_bar_time": "2026-12-04 13:10:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -8790,
@@ -52,43 +52,23 @@
     "ETH": {
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
-      "balance": 865785,
-      "equity": 867459,
-      "realized_pnl": -134215,
+      "balance": 867908,
+      "equity": 867908,
+      "realized_pnl": -132092,
       "withdrawn_total": 0,
-      "trades_count": 70,
-      "win_rate": 40.0,
-      "avg_R": -0.359,
-      "sum_R": -25.114,
+      "trades_count": 71,
+      "win_rate": 40.8,
+      "avg_R": -0.344,
+      "sum_R": -24.44,
       "max_drawdown_pct": 13.89,
-      "has_position": true,
-      "position": {
-        "id": "202612041245S",
-        "side": "숏",
-        "setup": "구간",
-        "grade": "B",
-        "entry_time": "2026-12-04 12:45:00",
-        "entry": 2165000,
-        "stop": 2165000,
-        "stop0": 2181090,
-        "t1": 2155000,
-        "next_target": 2149000,
-        "qty": 0.3068,
-        "qty_open": 0.1534,
-        "leverage": 0.77,
-        "risk_money": 4323,
-        "t1_done": true,
-        "realized_part": 1203,
-        "last_price": 2153000,
-        "unrealized_pnl": 1675,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:05:00",
+      "last_bar_time": "2026-12-04 13:10:00",
       "today": {
         "date": "2026-12-04",
-        "realized_pnl": -23176,
+        "realized_pnl": -21052,
         "no_new_entries": false,
         "reason": null
       }
@@ -109,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:05:00",
+      "last_bar_time": "2026-12-04 13:10:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -44039,
@@ -133,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:05:00",
+      "last_bar_time": "2026-12-04 13:10:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -2939,
@@ -142,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 13:10:23",
+  "updated_at": "2026-12-04 13:15:23",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 239,
@@ -166,7 +146,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-04 12:45:20",
+      "last_success": "2026-12-04 13:15:20",
       "error": null
     },
     "extractor": {
@@ -348,7 +328,7 @@
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
     "sum_d": 1.065,
-    "n_d": 289,
+    "n_d": 290,
     "definition": "d = 필터 R − 무필터 R (같은 신호 ID, 막힌 신호 필터 R = 0). 계좌 경로 차이는 두 장부 status 로 비교",
     "baseline": "baseline_v141_5m",
     "filter_pairs_csv": "research/news/filter_pairs.csv",
