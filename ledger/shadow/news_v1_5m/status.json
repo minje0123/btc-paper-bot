@@ -28,9 +28,9 @@
     "BTC": {
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
-      "balance": 940356,
-      "equity": 941285,
-      "realized_pnl": -59644,
+      "balance": 941828,
+      "equity": 943564,
+      "realized_pnl": -58172,
       "withdrawn_total": 0,
       "trades_count": 48,
       "win_rate": 37.5,
@@ -45,26 +45,26 @@
         "grade": "B",
         "entry_time": "2026-12-04 13:35:00",
         "entry": 70599000,
-        "stop": 70885204,
+        "stop": 70599000,
         "stop0": 70885204,
         "t1": 70349000,
-        "next_target": null,
+        "next_target": 70325000,
         "qty": 0.0164,
-        "qty_open": 0.0164,
+        "qty_open": 0.0082,
         "leverage": 1.23,
         "risk_money": 4702,
-        "t1_done": false,
-        "realized_part": 0,
-        "last_price": 70507000,
-        "unrealized_pnl": 930,
+        "t1_done": true,
+        "realized_part": 1472,
+        "last_price": 70352000,
+        "unrealized_pnl": 1736,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:40:00",
+      "last_bar_time": "2026-12-04 13:45:00",
       "today": {
         "date": "2026-12-04",
-        "realized_pnl": -8790,
+        "realized_pnl": -7318,
         "no_new_entries": false,
         "reason": null
       }
@@ -83,9 +83,16 @@
       "max_drawdown_pct": 13.89,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-04 13:45:00",
+        "stop": 2150074.5,
+        "t1": 2127388.25
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:40:00",
+      "last_bar_time": "2026-12-04 13:45:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -21052,
@@ -109,7 +116,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:40:00",
+      "last_bar_time": "2026-12-04 13:45:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -44039,
@@ -133,7 +140,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 13:40:00",
+      "last_bar_time": "2026-12-04 13:45:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -2939,
@@ -142,7 +149,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 13:45:25",
+  "updated_at": "2026-12-04 13:50:24",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 239,
@@ -343,7 +350,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 294,
+    "signals": 295,
     "blocked": 5,
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
