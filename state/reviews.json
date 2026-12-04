@@ -1347,6 +1347,22 @@
       "text": "상위 타임프레임과 15분봉의 하락 방향에 맞춰 주요 스윙레벨과 오더블록에서 숏 진입한 후, 가격이 유리하게 전개되어 분할 익절을 통해 0.67R의 수익을 확정했습니다. 다음 매매에서도 진입 근거가 명확할 때 이처럼 추세 방향으로 분할 청산을 실행하는 자금 관리 방식을 유지할 필요가 있습니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-05 01:05:20"
+    },
+    "202612041240S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporar",
+      "at": "2026-12-05 01:10:20"
+    },
+    "SOL-202612041240S": {
+      "text": "상위 타임프레임과 15분 봉의 하락 방향이 일치한 가운데 주요 스윙레벨과 오더블록에서 숏 진입하여, 1.657R의 MFE를 기록하며 빠르게 목표가를 달성해 수익을 낼 수 있었습니다. 다만 T1 반익절 이후 추가 하락 구간에서 규칙에 따라 다음 스윙에서 전량 청산했으므로, 다음에는 이익 보존과 잔여 포지션 관리의 효율성을 점검해 볼 필요가 있습니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 01:10:20"
+    },
+    "ETH-202612041040L": {
+      "text": "상위 1시간 차트의 하락 추세와 반대로 15분 상승 흐름만 보고 롱 포지션에 진입하여 역추세 압력을 이기지 못하고 손절로 마감되었습니다. 다음에는 진입 전 상위 타임프레임의 방향성과 일치하는지 반드시 확인하고, 역방향 진입일 경우 변동성 지표와 리스크 관리를 더 엄격히 점검해야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 01:10:20"
     }
   },
   "model": "gemini-flash-lite-latest",
