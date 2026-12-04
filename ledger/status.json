@@ -17,9 +17,9 @@
   "total_value": 793281,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 795967,
+  "equity": 794801,
   "realized_pnl": -206719,
-  "unrealized_pnl": 2685,
+  "unrealized_pnl": 1519,
   "trades_count": 123,
   "win_rate": 40.7,
   "avg_R": -0.354,
@@ -44,12 +44,12 @@
     "risk_money": 3951,
     "t1_done": true,
     "realized_part": 2503,
-    "last_price": 68809000,
-    "unrealized_pnl": 2685,
+    "last_price": 69074000,
+    "unrealized_pnl": 1519,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
-  "pending_close": null,
+  "pending_close": "반대 장악형",
   "today": {
     "date": "2026-12-04",
     "realized_pnl": -64959,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3966
   },
-  "last_bar_time": "2026-12-04 19:10:00",
-  "last_price": 68809000,
+  "last_bar_time": "2026-12-04 19:15:00",
+  "last_price": 69074000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 19:15:23",
+  "updated_at": "2026-12-04 19:20:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,24 +106,24 @@
       "risk_money": 3951,
       "t1_done": true,
       "realized_part": 2503,
-      "last_price": 68809000,
-      "unrealized_pnl": 2685,
+      "last_price": 69074000,
+      "unrealized_pnl": 1519,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
-      "pending_close": null
+      "pending_close": "반대 장악형"
     }
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 68809000,
-    "ETH": 2112000,
-    "SOL": 91050.0,
-    "XRP": 1109.0
+    "BTC": 69074000,
+    "ETH": 2121000,
+    "SOL": 91500.0,
+    "XRP": 1112.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 19:10:00",
-    "ETH": "2026-12-04 19:10:00",
-    "SOL": "2026-12-04 19:10:00",
-    "XRP": "2026-12-04 19:10:00"
+    "BTC": "2026-12-04 19:15:00",
+    "ETH": "2026-12-04 19:15:00",
+    "SOL": "2026-12-04 19:15:00",
+    "XRP": "2026-12-04 19:15:00"
   },
   "independent_clusters": 95,
   "stop_decomp": {
