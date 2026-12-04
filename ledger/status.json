@@ -26,7 +26,19 @@
   "max_drawdown_pct": 22.96,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "숏",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-04 13:30:00",
+    "signal_close": 70600000,
+    "stop": 70885204,
+    "t1": 70349000,
+    "qty": 0.0137,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-04",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3910
   },
-  "last_bar_time": "2026-12-04 13:25:00",
-  "last_price": 70659000,
+  "last_bar_time": "2026-12-04 13:30:00",
+  "last_price": 70600000,
   "data_source": "upbit",
-  "data_source_this_run": null,
-  "updated_at": "2026-12-04 13:30:37",
+  "data_source_this_run": "upbit",
+  "updated_at": "2026-12-04 13:35:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 3910,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-04 13:30:00",
+      "signal_close": 70600000,
+      "stop": 70885204,
+      "t1": 70349000,
+      "qty": 0.0137,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3910,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 70659000,
-    "ETH": 2156000,
-    "SOL": 92350.0,
-    "XRP": 1149.0
+    "BTC": 70600000,
+    "ETH": 2154000,
+    "SOL": 92050.0,
+    "XRP": 1147.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 13:25:00",
-    "ETH": "2026-12-04 13:25:00",
-    "SOL": "2026-12-04 13:25:00",
-    "XRP": "2026-12-04 13:25:00"
+    "BTC": "2026-12-04 13:30:00",
+    "ETH": "2026-12-04 13:30:00",
+    "SOL": "2026-12-04 13:30:00",
+    "XRP": "2026-12-04 13:30:00"
   },
   "independent_clusters": 89,
   "stop_decomp": {
