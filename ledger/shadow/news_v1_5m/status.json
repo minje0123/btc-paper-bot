@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 04:35:00",
+      "last_bar_time": "2026-12-05 04:40:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 04:35:00",
+      "last_bar_time": "2026-12-05 04:40:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 04:35:00",
+      "last_bar_time": "2026-12-05 04:40:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 11515,
@@ -113,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 04:35:00",
+      "last_bar_time": "2026-12-05 04:40:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 3018,
@@ -122,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 04:40:24",
+  "updated_at": "2026-12-05 04:45:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 255,
@@ -146,15 +146,15 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-05 04:10:21",
+      "last_success": "2026-12-05 04:45:21",
       "error": null
     },
     "extractor": {
       "state": "BACKOFF",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 0,
-      "backoff_until": "2026-12-05 00:35:21"
+      "queue": 1,
+      "backoff_until": "2026-12-06 01:15:20"
     },
     "unmapped_count": 0,
     "last_decision": {
