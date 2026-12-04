@@ -26,7 +26,19 @@
   "max_drawdown_pct": 22.96,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "숏",
+    "setup": "구간",
+    "grade": "A",
+    "signal_time": "2026-12-04 16:35:00",
+    "signal_close": 69943000,
+    "stop": 70235100,
+    "t1": 69655000,
+    "qty": 0.0134,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-04",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3915
   },
-  "last_bar_time": "2026-12-04 16:30:00",
-  "last_price": 70022000,
+  "last_bar_time": "2026-12-04 16:35:00",
+  "last_price": 69943000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 16:35:23",
+  "updated_at": "2026-12-04 16:40:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 3915,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "숏",
+      "setup": "구간",
+      "grade": "A",
+      "signal_time": "2026-12-04 16:35:00",
+      "signal_close": 69943000,
+      "stop": 70235100,
+      "t1": 69655000,
+      "qty": 0.0134,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3915,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 70022000,
-    "ETH": 2124000,
-    "SOL": 92400.0,
+    "BTC": 69943000,
+    "ETH": 2116000,
+    "SOL": 92000.0,
     "XRP": 1146.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 16:30:00",
-    "ETH": "2026-12-04 16:30:00",
-    "SOL": "2026-12-04 16:30:00",
-    "XRP": "2026-12-04 16:30:00"
+    "BTC": "2026-12-04 16:35:00",
+    "ETH": "2026-12-04 16:35:00",
+    "SOL": "2026-12-04 16:35:00",
+    "XRP": "2026-12-04 16:35:00"
   },
   "independent_clusters": 92,
   "stop_decomp": {
