@@ -1327,6 +1327,23 @@
       "text": "상위 1시간과 15분 차트의 하락 방향성에 맞춰 숏 포지션을 진입하고 T1 목표가에서 적절히 반익절을 실행하여 수익을 확보했습니다. 진입 직전 극단적인 ATR 백분위 상황에서 거래량 급증을 근거로 잔여 물량을 정리하며 0.61R의 수익으로 거래를 잘 마무리했습니다. 다음에는 MFE 도달 시점과 거래량 급증 구간에서 전량 청산 타이밍을 조금 더 효율적으로 잡는 과정을 점검해 보면 좋겠습니다.",
       "model": "gemini-flash-lite-latest",
       "at": "2026-12-05 00:55:20"
+    },
+    "SOL-202612041525S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: TimeoutError: Th",
+      "at": "2026-12-05 01:00:20"
+    },
+    "ETH-202612041350S": {
+      "text": "상위 1시간과 15분 차트의 하락 방향성에 맞춰 주요 스윙레벨에서 숏 포지션을 진입한 덕분에, T1 목표가 달성과 유리한 리스크 대비 보상 비율(1.5R)을 확보하며 수익으로 거래를 마칠 수 있었습니다. 다만 진입 직전 낮은 ATR 백분위 환경에서 역방향 장악형 캔들에 선제적으로 대응하지 못한 점을 감안하여, 다음에는 변동성이 낮은 국면에서 반대 신호 발생 시 더 빠른 대응 여부를 점검해야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 01:00:20"
+    },
+    "202612041335S": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: HTTP 503 UNAVAIL",
+      "at": "2026-12-05 01:00:20"
     }
   },
   "model": "gemini-flash-lite-latest",
