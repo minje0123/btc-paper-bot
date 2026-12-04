@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 06:45:00",
+      "last_bar_time": "2026-12-05 06:50:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 3070,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 06:45:00",
+      "last_bar_time": "2026-12-05 06:50:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -109,7 +109,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 06:45:00",
+      "last_bar_time": "2026-12-05 06:50:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 6405,
@@ -120,9 +120,9 @@
     "SOL": {
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
-      "balance": 852549,
-      "equity": 856851,
-      "realized_pnl": -147451,
+      "balance": 855630,
+      "equity": 858680,
+      "realized_pnl": -144370,
       "withdrawn_total": 0,
       "trades_count": 93,
       "win_rate": 41.9,
@@ -137,32 +137,32 @@
         "grade": "A",
         "entry_time": "2026-12-05 06:25:00",
         "entry": 84290,
-        "stop": 84892,
+        "stop": 84290,
         "stop0": 84892,
         "t1": 83350,
         "next_target": null,
         "qty": 7.1954,
-        "qty_open": 7.1954,
+        "qty_open": 3.5977,
         "leverage": 0.71,
         "risk_money": 4263,
-        "t1_done": false,
-        "realized_part": 0,
-        "last_price": 83650,
-        "unrealized_pnl": 4302,
+        "t1_done": true,
+        "realized_part": 3080,
+        "last_price": 83400,
+        "unrealized_pnl": 3050,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 06:45:00",
+      "last_bar_time": "2026-12-05 06:50:00",
       "today": {
         "date": "2026-12-05",
-        "realized_pnl": 5265,
+        "realized_pnl": 8345,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-12-05 06:50:25",
+  "updated_at": "2026-12-05 06:55:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 256,
@@ -186,7 +186,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-05 06:20:21",
+      "last_success": "2026-12-05 06:55:20",
       "error": null
     },
     "extractor": {
