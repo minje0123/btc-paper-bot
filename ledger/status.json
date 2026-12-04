@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4010
   },
-  "last_bar_time": "2026-12-04 09:00:00",
-  "last_price": 71943000,
+  "last_bar_time": "2026-12-04 09:05:00",
+  "last_price": 71806000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 09:05:23",
+  "updated_at": "2026-12-04 09:10:22",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 71943000,
+    "BTC": 71806000,
     "ETH": 2192000,
-    "SOL": 93650.0,
-    "XRP": 1157.0
+    "SOL": 93700.0,
+    "XRP": 1158.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 09:00:00",
-    "ETH": "2026-12-04 09:00:00",
-    "SOL": "2026-12-04 09:00:00",
-    "XRP": "2026-12-04 09:00:00"
+    "BTC": "2026-12-04 09:05:00",
+    "ETH": "2026-12-04 09:05:00",
+    "SOL": "2026-12-04 09:05:00",
+    "XRP": "2026-12-04 09:05:00"
   },
   "independent_clusters": 84,
   "stop_decomp": {
@@ -193,14 +193,14 @@
       "state": "BACKOFF",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-12-05 00:35:21"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-03 23:10:20",
-      "title": "Lido expands into lending with checks for stolen crypto collateral",
-      "decision": "EXTRACTOR_FAILED",
+      "decided_at": "2026-12-04 09:10:20",
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "decision": "NOT_EXTRACTED",
       "rows": null,
       "targets": null,
       "effective_at": null,
