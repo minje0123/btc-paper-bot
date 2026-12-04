@@ -1267,6 +1267,22 @@
       "fails": 1,
       "last_error": "gemini-flash-lite-latest: TimeoutError: The read operation timed out / gemini-flash-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporar",
       "at": "2026-12-04 00:35:21"
+    },
+    "202612042305L": {
+      "text": "",
+      "fails": 1,
+      "last_error": "gemini-flash-lite-latest: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / gemini-flash-latest: TimeoutError: Th",
+      "at": "2026-12-05 00:40:20"
+    },
+    "202612042230L": {
+      "text": "1시간 봉이 하락 추세였음에도 15분 상승 방향과 주요 지지 구간의 복합 근거를 활용하여 짧은 보유 시간 동안 유리한 가격 흐름을 포착했기에 승리했습니다. 다음에는 주요 경제지표 발표 전후의 변동성 확대 구간에서 거래량 급증에 따른 청산 판단이 적절했는지와 상위 프레임의 역방향 리스크를 함께 점검해야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 00:40:20"
+    },
+    "SOL-202612042155S": {
+      "text": "1시간 상승 추세인 상황에서 하락 숏 포지션으로 진입하고 중요한 경제 지표 발표를 앞두고 있어 가격이 반대 방향으로 튀며 돌파 실패로 -0.47R 손실을 기록했습니다. 다음에는 상위 시간대 추세와 주요 경제 일정의 유무를 철저히 확인하여 역방향 진입과 이벤트 리스크를 피해야 합니다.",
+      "model": "gemini-flash-lite-latest",
+      "at": "2026-12-05 00:40:20"
     }
   },
   "model": "gemini-flash-lite-latest",
