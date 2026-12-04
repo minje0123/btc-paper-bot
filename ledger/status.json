@@ -17,9 +17,9 @@
   "total_value": 799006,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 798028,
+  "equity": 797356,
   "realized_pnl": -200994,
-  "unrealized_pnl": -979,
+  "unrealized_pnl": -1651,
   "trades_count": 106,
   "win_rate": 37.7,
   "avg_R": -0.398,
@@ -44,8 +44,8 @@
     "risk_money": 4010,
     "t1_done": false,
     "realized_part": 0,
-    "last_price": 94050.0,
-    "unrealized_pnl": -1392,
+    "last_price": 93950.0,
+    "unrealized_pnl": -2064,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
   "pending_entry": null,
@@ -69,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3995
   },
-  "last_bar_time": "2026-12-04 10:15:00",
-  "last_price": 72177000,
+  "last_bar_time": "2026-12-04 10:20:00",
+  "last_price": 72120000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-04 10:20:23",
+  "updated_at": "2026-12-04 10:25:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -106,8 +106,8 @@
       "risk_money": 4010,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 94050.0,
-      "unrealized_pnl": -1392,
+      "last_price": 93950.0,
+      "unrealized_pnl": -2064,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     },
@@ -123,7 +123,7 @@
       "stop": 1170.0,
       "stop0": 1152.4235,
       "t1": 1183.0,
-      "next_target": 1190.0,
+      "next_target": 1187.0,
       "qty": 241.9239,
       "qty_open": 120.962,
       "leverage": 0.35,
@@ -138,16 +138,16 @@
   ],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 72177000,
+    "BTC": 72120000,
     "ETH": 2191000,
-    "SOL": 94050.0,
+    "SOL": 93950.0,
     "XRP": 1174.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-04 10:15:00",
-    "ETH": "2026-12-04 10:15:00",
-    "SOL": "2026-12-04 10:15:00",
-    "XRP": "2026-12-04 10:15:00"
+    "BTC": "2026-12-04 10:20:00",
+    "ETH": "2026-12-04 10:20:00",
+    "SOL": "2026-12-04 10:20:00",
+    "XRP": "2026-12-04 10:20:00"
   },
   "independent_clusters": 85,
   "stop_decomp": {
