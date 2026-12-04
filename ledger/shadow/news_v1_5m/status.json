@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 22:30:00",
+      "last_bar_time": "2026-12-04 22:35:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 2546,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 22:30:00",
+      "last_bar_time": "2026-12-04 22:35:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -22537,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 22:30:00",
+      "last_bar_time": "2026-12-04 22:35:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -45046,
@@ -113,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 22:30:00",
+      "last_bar_time": "2026-12-04 22:35:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -8941,
@@ -122,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 22:35:24",
+  "updated_at": "2026-12-04 22:40:23",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 248,
@@ -325,10 +325,10 @@
   "filter_summary": {
     "signals": 307,
     "blocked": 6,
-    "blocked_base_closed": 3,
-    "blocked_base_sumR": -1.055,
-    "sum_d": 1.073,
-    "n_d": 303,
+    "blocked_base_closed": 4,
+    "blocked_base_sumR": -0.074,
+    "sum_d": 0.091,
+    "n_d": 304,
     "definition": "d = 필터 R − 무필터 R (같은 신호 ID, 막힌 신호 필터 R = 0). 계좌 경로 차이는 두 장부 status 로 비교",
     "baseline": "baseline_v141_5m",
     "filter_pairs_csv": "research/news/filter_pairs.csv",
