@@ -42,9 +42,16 @@
       "max_drawdown_pct": 1.48,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-04 09:30:00",
+        "stop": 72951457.5,
+        "t1": 70150000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 09:00:00",
+      "last_bar_time": "2026-12-04 09:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -68,7 +75,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 09:00:00",
+      "last_bar_time": "2026-12-04 09:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -92,7 +99,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 09:00:00",
+      "last_bar_time": "2026-12-04 09:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -104,7 +111,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 1008410,
-      "equity": 1007064,
+      "equity": 1007540,
       "realized_pnl": 8410,
       "withdrawn_total": 0,
       "trades_count": 4,
@@ -130,13 +137,13 @@
         "risk_money": 5042,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 94350,
-        "unrealized_pnl": -1346,
+        "last_price": 94100,
+        "unrealized_pnl": -870,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 09:00:00",
+      "last_bar_time": "2026-12-04 09:30:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": 0,
@@ -145,7 +152,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 09:55:23",
+  "updated_at": "2026-12-04 10:00:23",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "B",
@@ -170,7 +177,7 @@
     "n_both": 11,
     "n_only_A": 57,
     "n_only_B": 0,
-    "n_open": 2,
+    "n_open": 3,
     "mean_d": 0.1094,
     "sd_d": 1.1791,
     "rho": 0.3512,
