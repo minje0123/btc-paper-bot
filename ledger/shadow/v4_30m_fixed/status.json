@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 03:30:00",
+      "last_bar_time": "2026-12-05 04:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 5283,
@@ -66,9 +66,16 @@
       "max_drawdown_pct": 2.35,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 04:00:00",
+        "stop": 2112943.0,
+        "t1": 2165000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 03:30:00",
+      "last_bar_time": "2026-12-05 04:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 2136,
@@ -80,7 +87,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 968466,
-      "equity": 978471,
+      "equity": 977232,
       "realized_pnl": -31534,
       "withdrawn_total": 0,
       "trades_count": 23,
@@ -106,13 +113,13 @@
         "risk_money": 4831,
         "t1_done": true,
         "realized_part": 2249,
-        "last_price": 1070,
-        "unrealized_pnl": 10005,
+        "last_price": 1076,
+        "unrealized_pnl": 8765,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
-      "pending_close": null,
-      "last_bar_time": "2026-12-05 03:30:00",
+      "pending_close": "반대 장악형",
+      "last_bar_time": "2026-12-05 04:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -136,7 +143,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 03:30:00",
+      "last_bar_time": "2026-12-05 04:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 0,
@@ -145,7 +152,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 04:25:24",
+  "updated_at": "2026-12-05 04:30:23",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
@@ -170,7 +177,7 @@
     "n_both": 16,
     "n_only_A": 63,
     "n_only_B": 0,
-    "n_open": 2,
+    "n_open": 3,
     "mean_d": 0.0477,
     "sd_d": 1.1787,
     "rho": 0.4023,
