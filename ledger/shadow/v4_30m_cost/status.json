@@ -42,12 +42,19 @@
       "max_drawdown_pct": 1.48,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 00:00:00",
+        "stop": 70455210.0,
+        "t1": 68557000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 23:30:00",
+      "last_bar_time": "2026-12-05 00:00:00",
       "today": {
-        "date": "2026-12-04",
-        "realized_pnl": 3584,
+        "date": "2026-12-05",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -68,9 +75,9 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 23:30:00",
+      "last_bar_time": "2026-12-05 00:00:00",
       "today": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
@@ -92,9 +99,9 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 23:30:00",
+      "last_bar_time": "2026-12-05 00:00:00",
       "today": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
@@ -116,16 +123,16 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 23:30:00",
+      "last_bar_time": "2026-12-05 00:00:00",
       "today": {
-        "date": "2026-12-04",
-        "realized_pnl": 193,
+        "date": "2026-12-05",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-12-05 00:25:24",
+  "updated_at": "2026-12-05 00:30:24",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "B",
@@ -146,16 +153,16 @@
     "group": "v4_30m",
     "A": "v4_30m_fixed",
     "B": "v4_30m_cost",
-    "n_signals": 76,
+    "n_signals": 77,
     "n_both": 15,
-    "n_only_A": 61,
+    "n_only_A": 62,
     "n_only_B": 0,
-    "n_open": 2,
-    "mean_d": 0.07,
-    "sd_d": 1.1925,
-    "rho": 0.397,
+    "n_open": 3,
+    "mean_d": 0.054,
+    "sd_d": 1.1929,
+    "rho": 0.3937,
     "n_required": 1117,
-    "progress": 0.068,
+    "progress": 0.0689,
     "n_required_prior": 1004,
     "delta_R": 0.1,
     "definition": "d = R_B − R_A (신호마다, 진입 안 한 쪽 0R). 필요 쌍 수 = ((1.96+0.84)·σ_d/0.10)²",
