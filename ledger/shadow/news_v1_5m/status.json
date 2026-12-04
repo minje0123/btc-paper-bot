@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:20:00",
+      "last_bar_time": "2026-12-04 10:25:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -7359,
@@ -63,9 +63,16 @@
       "max_drawdown_pct": 12.7,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-04 10:25:00",
+        "stop": 2186716.095,
+        "t1": 2208000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:20:00",
+      "last_bar_time": "2026-12-04 10:25:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -12463,
@@ -77,7 +84,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 768627,
-      "equity": 769022,
+      "equity": 769369,
       "realized_pnl": -231373,
       "withdrawn_total": 0,
       "trades_count": 81,
@@ -103,13 +110,13 @@
         "risk_money": 3836,
         "t1_done": true,
         "realized_part": 1368,
-        "last_price": 1174,
-        "unrealized_pnl": 395,
+        "last_price": 1177,
+        "unrealized_pnl": 742,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:20:00",
+      "last_bar_time": "2026-12-04 10:25:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -38143,
@@ -121,7 +128,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 855199,
-      "equity": 852999,
+      "equity": 853715,
       "realized_pnl": -144801,
       "withdrawn_total": 0,
       "trades_count": 84,
@@ -147,13 +154,13 @@
         "risk_money": 4276,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 93950,
-        "unrealized_pnl": -2200,
+        "last_price": 94050,
+        "unrealized_pnl": -1484,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-04 10:20:00",
+      "last_bar_time": "2026-12-04 10:25:00",
       "today": {
         "date": "2026-12-04",
         "realized_pnl": -1027,
@@ -162,7 +169,7 @@
       }
     }
   },
-  "updated_at": "2026-12-04 10:25:24",
+  "updated_at": "2026-12-04 10:30:24",
   "events_source": "news_v1",
   "blocked_signals": 5,
   "independent_clusters": 235,
@@ -363,7 +370,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 286,
+    "signals": 287,
     "blocked": 5,
     "blocked_base_closed": 3,
     "blocked_base_sumR": -1.055,
