@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 16:30:00",
+      "last_bar_time": "2026-12-05 17:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 16786,
@@ -68,7 +68,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 16:30:00",
+      "last_bar_time": "2026-12-05 17:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -4009,
@@ -80,7 +80,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 976914,
-      "equity": 973505,
+      "equity": 972584,
       "realized_pnl": -23086,
       "withdrawn_total": 0,
       "trades_count": 24,
@@ -106,13 +106,13 @@
         "risk_money": 4885,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 1029,
-        "unrealized_pnl": -3409,
+        "last_price": 1034,
+        "unrealized_pnl": -4330,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 16:30:00",
+      "last_bar_time": "2026-12-05 17:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 8448,
@@ -136,7 +136,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 16:30:00",
+      "last_bar_time": "2026-12-05 17:00:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -5665,
@@ -145,7 +145,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 17:25:25",
+  "updated_at": "2026-12-05 17:30:25",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
