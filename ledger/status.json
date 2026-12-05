@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 4054
   },
-  "last_bar_time": "2026-12-05 10:40:00",
-  "last_price": 60357000,
+  "last_bar_time": "2026-12-05 10:45:00",
+  "last_price": 60529000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 10:45:23",
+  "updated_at": "2026-12-05 10:50:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 60357000,
-    "ETH": 1893000,
-    "SOL": 76350.0,
-    "XRP": 983.0
+    "BTC": 60529000,
+    "ETH": 1896000,
+    "SOL": 76650.0,
+    "XRP": 987.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 10:40:00",
-    "ETH": "2026-12-05 10:40:00",
-    "SOL": "2026-12-05 10:40:00",
-    "XRP": "2026-12-05 10:40:00"
+    "BTC": "2026-12-05 10:45:00",
+    "ETH": "2026-12-05 10:45:00",
+    "SOL": "2026-12-05 10:45:00",
+    "XRP": "2026-12-05 10:45:00"
   },
   "independent_clusters": 111,
   "stop_decomp": {
@@ -168,13 +168,13 @@
       "state": "BACKOFF",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "queue": 2,
+      "queue": 1,
       "backoff_until": "2026-12-06 01:15:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-04 09:10:20",
-      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "decided_at": "2026-12-05 10:50:20",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
       "decision": "NOT_EXTRACTED",
       "rows": null,
       "targets": null,

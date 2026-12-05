@@ -489,7 +489,7 @@
    "fails": 0
   },
   "ac7713f21ddd": {
-   "status": "queued",
+   "status": "stale",
    "fails": 0
   },
   "0aba0cc549c4": {
@@ -498,7 +498,7 @@
   }
  },
  "extractor": {
-  "queue": 2,
+  "queue": 1,
   "last_attempt": "2026-12-03 23:10:20",
   "state": "BACKOFF",
   "last_error": "HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -560,8 +560,8 @@
  "elapsed_s": 0.0,
  "note": "news_v1 기록 전용 파이프라인 상태(봇이 갱신). 본 장부·baseline·v4 뉴스 정책과 무관. collector=뉴스 수집기, extractor=Gemini 사실 추출 — 두 실패는 따로 기록.",
  "last_decision": {
-  "decided_at": "2026-12-04 09:10:20",
-  "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+  "decided_at": "2026-12-05 10:50:20",
+  "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
   "decision": "NOT_EXTRACTED",
   "rows": null,
   "targets": null,
