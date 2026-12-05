@@ -47,11 +47,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3861
   },
-  "last_bar_time": "2026-12-06 01:40:00",
-  "last_price": 59117000,
+  "last_bar_time": "2026-12-06 01:45:00",
+  "last_price": 59250000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-06 01:45:43",
+  "updated_at": "2026-12-06 01:50:47",
   "warnings": [],
   "markets": [
     "BTC",
@@ -67,16 +67,16 @@
   "positions": [],
   "pending_entries": [],
   "last_prices": {
-    "BTC": 59117000,
-    "ETH": 1788000,
-    "SOL": 75800.0,
-    "XRP": 990.0
+    "BTC": 59250000,
+    "ETH": 1796000,
+    "SOL": 76050.0,
+    "XRP": 993.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-06 01:40:00",
-    "ETH": "2026-12-06 01:40:00",
-    "SOL": "2026-12-06 01:40:00",
-    "XRP": "2026-12-06 01:40:00"
+    "BTC": "2026-12-06 01:45:00",
+    "ETH": "2026-12-06 01:45:00",
+    "SOL": "2026-12-06 01:45:00",
+    "XRP": "2026-12-06 01:45:00"
   },
   "independent_clusters": 138,
   "stop_decomp": {
@@ -168,13 +168,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "TimeoutError: The read operation timed out",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-12-06 01:15:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-06 01:25:20",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "decided_at": "2026-12-06 01:50:20",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,

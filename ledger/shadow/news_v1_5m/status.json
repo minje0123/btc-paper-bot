@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 01:40:00",
+      "last_bar_time": "2026-12-06 01:45:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -5489,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 01:40:00",
+      "last_bar_time": "2026-12-06 01:45:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 13270,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 01:40:00",
+      "last_bar_time": "2026-12-06 01:45:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 1717,
@@ -113,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 01:40:00",
+      "last_bar_time": "2026-12-06 01:45:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 8269,
@@ -122,7 +122,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 01:45:44",
+  "updated_at": "2026-12-06 01:50:48",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 287,
@@ -153,13 +153,13 @@
       "state": "FAIL",
       "last_success": "2026-11-23 04:25:21",
       "last_error": "TimeoutError: The read operation timed out",
-      "queue": 1,
+      "queue": 0,
       "backoff_until": "2026-12-06 01:15:20"
     },
     "unmapped_count": 0,
     "last_decision": {
-      "decided_at": "2026-12-06 01:25:20",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "decided_at": "2026-12-06 01:50:20",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "decision": "EXTRACTOR_FAILED",
       "rows": null,
       "targets": null,
@@ -170,6 +170,21 @@
     },
     "holds_active": 0,
     "recent": [
+      {
+        "decided_at": "2026-12-06 01:50:20",
+        "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+        "legacy": "추가 안 됨 (규칙 해당 없음)",
+        "decision": "EXTRACTOR_FAILED",
+        "rows": "",
+        "targets": "",
+        "window": "",
+        "evidence": "",
+        "rules_version": "news_rules_v1.0",
+        "diff": "둘 다 차단 없음",
+        "event_type": "",
+        "confirmation": ""
+      },
       {
         "decided_at": "2026-12-06 01:25:20",
         "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
@@ -294,21 +309,6 @@
         "decided_at": "2026-12-03 07:15:20",
         "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
         "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "legacy": "추가 안 됨 (규칙 해당 없음)",
-        "decision": "EXTRACTOR_FAILED",
-        "rows": "",
-        "targets": "",
-        "window": "",
-        "evidence": "",
-        "rules_version": "news_rules_v1.0",
-        "diff": "둘 다 차단 없음",
-        "event_type": "",
-        "confirmation": ""
-      },
-      {
-        "decided_at": "2026-12-03 03:30:20",
-        "title": "Frozen USD1 from Binance hack returned to exchange",
-        "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "legacy": "추가 안 됨 (규칙 해당 없음)",
         "decision": "EXTRACTOR_FAILED",
         "rows": "",
