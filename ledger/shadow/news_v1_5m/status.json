@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 05:35:00",
+      "last_bar_time": "2026-12-06 05:40:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -16170,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 05:35:00",
+      "last_bar_time": "2026-12-06 05:40:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 13270,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 05:35:00",
+      "last_bar_time": "2026-12-06 05:40:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -8731,
@@ -101,14 +101,14 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 825636,
-      "equity": 829414,
+      "equity": 825178,
       "realized_pnl": -174364,
       "withdrawn_total": 0,
       "trades_count": 107,
       "win_rate": 40.2,
       "avg_R": -0.343,
       "sum_R": -36.677,
-      "max_drawdown_pct": 17.6,
+      "max_drawdown_pct": 17.64,
       "has_position": true,
       "position": {
         "id": "202612060500L",
@@ -127,13 +127,13 @@
         "risk_money": 4128,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 77850,
-        "unrealized_pnl": 3778,
+        "last_price": 77400,
+        "unrealized_pnl": -459,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 05:35:00",
+      "last_bar_time": "2026-12-06 05:40:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -2015,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 05:40:24",
+  "updated_at": "2026-12-06 05:45:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 293,
