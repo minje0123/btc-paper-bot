@@ -29,7 +29,7 @@
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
       "balance": 937699,
-      "equity": 937699,
+      "equity": 940329,
       "realized_pnl": -62301,
       "withdrawn_total": 0,
       "trades_count": 59,
@@ -37,18 +37,31 @@
       "avg_R": -0.212,
       "sum_R": -12.515,
       "max_drawdown_pct": 7.69,
-      "has_position": false,
-      "position": null,
-      "pending_entry": {
+      "has_position": true,
+      "position": {
+        "id": "202612051920S",
         "side": "숏",
         "setup": "구간",
         "grade": "B",
-        "signal_time": "2026-12-05 19:15:00",
-        "stop": 61724847.0,
-        "t1": 61184000.0
+        "entry_time": "2026-12-05 19:20:00",
+        "entry": 61432000,
+        "stop": 61724847,
+        "stop0": 61724847,
+        "t1": 61184000,
+        "next_target": null,
+        "qty": 0.0175,
+        "qty_open": 0.0175,
+        "leverage": 1.15,
+        "risk_money": 4688,
+        "t1_done": false,
+        "realized_part": 0,
+        "last_price": 61251000,
+        "unrealized_pnl": 2630,
+        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:15:00",
+      "last_bar_time": "2026-12-05 19:20:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -8524,
@@ -72,7 +85,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:15:00",
+      "last_bar_time": "2026-12-05 19:20:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -14523,
@@ -96,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:15:00",
+      "last_bar_time": "2026-12-05 19:20:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -498,
@@ -120,7 +133,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:15:00",
+      "last_bar_time": "2026-12-05 19:20:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -10375,
@@ -129,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 19:20:25",
+  "updated_at": "2026-12-05 19:25:24",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 278,
