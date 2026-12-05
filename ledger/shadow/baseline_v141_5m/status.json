@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 14:05:00",
+      "last_bar_time": "2026-12-05 14:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -8552,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 14:05:00",
+      "last_bar_time": "2026-12-05 14:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -4658,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 14:05:00",
+      "last_bar_time": "2026-12-05 14:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 2038,
@@ -111,9 +111,16 @@
       "max_drawdown_pct": 16.38,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "A",
+        "signal_time": "2026-12-05 14:10:00",
+        "stop": 79639.79999999999,
+        "t1": 78350.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 14:05:00",
+      "last_bar_time": "2026-12-05 14:10:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -9464,
@@ -122,7 +129,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 14:10:24",
+  "updated_at": "2026-12-05 14:15:24",
   "independent_clusters": 270,
   "stop_decomp": {
     "plan_R": -1.0,
