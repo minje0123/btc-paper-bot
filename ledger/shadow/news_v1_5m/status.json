@@ -41,10 +41,10 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 23:55:00",
+      "last_bar_time": "2026-12-06 00:00:00",
       "today": {
-        "date": "2026-12-05",
-        "realized_pnl": 3753,
+        "date": "2026-12-06",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -53,7 +53,7 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 860765,
-      "equity": 860331,
+      "equity": 862187,
       "realized_pnl": -139235,
       "withdrawn_total": 0,
       "trades_count": 83,
@@ -79,16 +79,16 @@
         "risk_money": 4304,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 1807000,
-        "unrealized_pnl": -434,
+        "last_price": 1801000,
+        "unrealized_pnl": 1422,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 23:55:00",
+      "last_bar_time": "2026-12-06 00:00:00",
       "today": {
-        "date": "2026-12-05",
-        "realized_pnl": -5658,
+        "date": "2026-12-06",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -97,7 +97,7 @@
       "market": "KRW-XRP",
       "initial_capital": 1000000.0,
       "balance": 755343,
-      "equity": 756453,
+      "equity": 758229,
       "realized_pnl": -244657,
       "withdrawn_total": 0,
       "trades_count": 99,
@@ -123,16 +123,16 @@
         "risk_money": 3777,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 998,
-        "unrealized_pnl": 1110,
+        "last_price": 994,
+        "unrealized_pnl": 2886,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 23:55:00",
+      "last_bar_time": "2026-12-06 00:00:00",
       "today": {
-        "date": "2026-12-05",
-        "realized_pnl": -6381,
+        "date": "2026-12-06",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
@@ -141,7 +141,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 827651,
-      "equity": 827313,
+      "equity": 828719,
       "realized_pnl": -172349,
       "withdrawn_total": 0,
       "trades_count": 104,
@@ -167,22 +167,22 @@
         "risk_money": 4138,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 76250,
-        "unrealized_pnl": -338,
+        "last_price": 76050,
+        "unrealized_pnl": 1068,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 23:55:00",
+      "last_bar_time": "2026-12-06 00:00:00",
       "today": {
-        "date": "2026-12-05",
-        "realized_pnl": -19634,
+        "date": "2026-12-06",
+        "realized_pnl": 0,
         "no_new_entries": false,
         "reason": null
       }
     }
   },
-  "updated_at": "2026-12-06 00:00:26",
+  "updated_at": "2026-12-06 00:05:26",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 282,
