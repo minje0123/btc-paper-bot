@@ -20,38 +20,31 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 360,
-  "win_rate": 40.8,
-  "avg_R": -0.338,
-  "sum_R": -121.512,
+  "trades_count": 361,
+  "win_rate": 40.7,
+  "avg_R": -0.34,
+  "sum_R": -122.7,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
-      "balance": 950960,
-      "equity": 950960,
-      "realized_pnl": -49040,
+      "balance": 945304,
+      "equity": 945304,
+      "realized_pnl": -54696,
       "withdrawn_total": 0,
-      "trades_count": 66,
-      "win_rate": 40.9,
-      "avg_R": -0.151,
-      "sum_R": -9.955,
+      "trades_count": 67,
+      "win_rate": 40.3,
+      "avg_R": -0.166,
+      "sum_R": -11.143,
       "max_drawdown_pct": 6.99,
       "has_position": false,
       "position": null,
-      "pending_entry": {
-        "side": "롱",
-        "setup": "C",
-        "grade": "",
-        "signal_time": "2026-12-06 04:10:00",
-        "stop": 59325322.5,
-        "t1": 59988000.0
-      },
+      "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 04:10:00",
+      "last_bar_time": "2026-12-06 04:15:00",
       "today": {
         "date": "2026-12-06",
-        "realized_pnl": -10797,
+        "realized_pnl": -16453,
         "no_new_entries": false,
         "reason": null
       }
@@ -72,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 04:10:00",
+      "last_bar_time": "2026-12-06 04:15:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 13270,
@@ -96,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 04:10:00",
+      "last_bar_time": "2026-12-06 04:15:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 1690,
@@ -120,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 04:10:00",
+      "last_bar_time": "2026-12-06 04:15:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -2015,
@@ -129,18 +122,18 @@
       }
     }
   },
-  "updated_at": "2026-12-06 04:15:25",
-  "independent_clusters": 293,
+  "updated_at": "2026-12-06 04:20:26",
+  "independent_clusters": 294,
   "stop_decomp": {
     "plan_R": -1.0,
     "gap_R": -0.001,
-    "slip_R": -0.0666,
-    "fee_entry_R": -0.0878,
+    "slip_R": -0.0663,
+    "fee_entry_R": -0.0879,
     "fee_exit_R": -0.088,
-    "sum_R": -1.2434,
-    "R": -1.2434,
-    "risk_ratio": 1.0558,
-    "n": 208
+    "sum_R": -1.2431,
+    "R": -1.2431,
+    "risk_ratio": 1.0556,
+    "n": 209
   },
   "r_definition": "R = 거래 손익(수수료 포함) ÷ (수량 × |진입 체결가 − 최초 손절가|)"
 }
