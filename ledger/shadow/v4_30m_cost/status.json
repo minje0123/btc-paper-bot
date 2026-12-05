@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:00:00",
+      "last_bar_time": "2026-12-05 19:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 16576,
@@ -68,7 +68,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:00:00",
+      "last_bar_time": "2026-12-05 19:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -5897,
@@ -90,9 +90,16 @@
       "max_drawdown_pct": 0.56,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "C",
+        "grade": "",
+        "signal_time": "2026-12-05 19:30:00",
+        "stop": 1050.5249999999999,
+        "t1": 971.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 19:00:00",
+      "last_bar_time": "2026-12-05 19:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -5570,
@@ -104,7 +111,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 1006519,
-      "equity": 1010654,
+      "equity": 1009854,
       "realized_pnl": 6519,
       "withdrawn_total": 0,
       "trades_count": 7,
@@ -130,13 +137,13 @@
         "risk_money": 5014,
         "t1_done": true,
         "realized_part": 3658,
-        "last_price": 77700,
-        "unrealized_pnl": 4135,
+        "last_price": 78000,
+        "unrealized_pnl": 3335,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
-      "pending_close": null,
-      "last_bar_time": "2026-12-05 19:00:00",
+      "pending_close": "거래량 급증",
+      "last_bar_time": "2026-12-05 19:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -2084,
@@ -145,7 +152,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 19:55:24",
+  "updated_at": "2026-12-05 20:00:24",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "B",
@@ -170,7 +177,7 @@
     "n_both": 20,
     "n_only_A": 66,
     "n_only_B": 1,
-    "n_open": 1,
+    "n_open": 2,
     "mean_d": 0.0341,
     "sd_d": 1.1643,
     "rho": 0.4183,
