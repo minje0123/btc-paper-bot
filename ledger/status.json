@@ -17,9 +17,9 @@
   "total_value": 755680,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 756790,
+  "equity": 756100,
   "realized_pnl": -244320,
-  "unrealized_pnl": 1110,
+  "unrealized_pnl": 420,
   "trades_count": 176,
   "win_rate": 42.6,
   "avg_R": -0.293,
@@ -48,19 +48,7 @@
     "unrealized_pnl": 1110,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
-  "pending_entry": {
-    "market": "KRW-ETH",
-    "coin": "ETH",
-    "side": "숏",
-    "setup": "구간",
-    "grade": "B",
-    "signal_time": "2026-12-05 23:50:00",
-    "signal_close": 1807000,
-    "stop": 1820910,
-    "t1": 1786135,
-    "qty": 0.2716,
-    "note": "다음 봉 시가에 진입 예정"
-  },
+  "pending_entry": null,
   "pending_close": null,
   "today": {
     "date": "2026-12-05",
@@ -81,11 +69,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3778
   },
-  "last_bar_time": "2026-12-05 23:50:00",
-  "last_price": 59173000,
+  "last_bar_time": "2026-12-05 23:55:00",
+  "last_price": 59229000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-05 23:55:24",
+  "updated_at": "2026-12-06 00:00:25",
   "warnings": [],
   "markets": [
     "BTC",
@@ -122,51 +110,68 @@
       "unrealized_pnl": 1110,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
-    }
-  ],
-  "pending_entries": [
+    },
     {
       "market": "KRW-ETH",
       "coin": "ETH",
+      "id": "ETH-202612052355S",
       "side": "숏",
       "setup": "구간",
       "grade": "B",
-      "signal_time": "2026-12-05 23:50:00",
-      "signal_close": 1807000,
+      "entry_time": "2026-12-05 23:55:00",
+      "entry": 1806500,
       "stop": 1820910,
+      "stop0": 1820910,
       "t1": 1786135,
+      "next_target": null,
       "qty": 0.2716,
-      "note": "다음 봉 시가에 진입 예정",
+      "qty_open": 0.2716,
+      "leverage": 0.65,
       "risk_money": 3778,
-      "risk_cut": false
+      "t1_done": false,
+      "realized_part": 0,
+      "last_price": 1807000,
+      "unrealized_pnl": -381,
+      "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
+      "pending_close": null
     },
     {
       "market": "KRW-SOL",
       "coin": "SOL",
+      "id": "SOL-202612052355S",
       "side": "숏",
       "setup": "구간",
       "grade": "B",
-      "signal_time": "2026-12-05 23:50:00",
-      "signal_close": 76250.0,
+      "entry_time": "2026-12-05 23:55:00",
+      "entry": 76240.0,
       "stop": 76838.4,
+      "stop0": 76838.4,
       "t1": 75367.4,
+      "next_target": null,
       "qty": 6.4214,
-      "note": "다음 봉 시가에 진입 예정",
+      "qty_open": 6.4214,
+      "leverage": 0.65,
       "risk_money": 3778,
-      "risk_cut": false
+      "t1_done": false,
+      "realized_part": 0,
+      "last_price": 76250.0,
+      "unrealized_pnl": -309,
+      "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
+      "pending_close": null
     }
   ],
+  "pending_entries": [],
   "last_prices": {
-    "BTC": 59173000,
+    "BTC": 59229000,
     "ETH": 1807000,
     "SOL": 76250.0,
     "XRP": 998.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-05 23:50:00",
-    "ETH": "2026-12-05 23:50:00",
-    "SOL": "2026-12-05 23:50:00",
-    "XRP": "2026-12-05 23:50:00"
+    "BTC": "2026-12-05 23:55:00",
+    "ETH": "2026-12-05 23:55:00",
+    "SOL": "2026-12-05 23:55:00",
+    "XRP": "2026-12-05 23:55:00"
   },
   "independent_clusters": 133,
   "stop_decomp": {
@@ -196,7 +201,7 @@
     "schedule": "OK",
     "breaking": "OK",
     "last_success_schedule": "2026-12-05 20:55:21",
-    "last_success_breaking": "2026-12-05 23:30:20",
+    "last_success_breaking": "2026-12-06 00:00:21",
     "upcoming": [
       {
         "time": "2026-12-05 23:35:00",
@@ -207,7 +212,7 @@
       }
     ],
     "last_attempt_schedule": "2026-12-05 20:55:21",
-    "last_attempt_breaking": "2026-12-05 23:30:20",
+    "last_attempt_breaking": "2026-12-06 00:00:21",
     "schedule_items_last": 8,
     "breaking_items_last": 75,
     "schedule_error": null,
@@ -230,21 +235,21 @@
       },
       "coindesk": {
         "ok": true,
-        "last_success": "2026-12-05 23:30:20",
+        "last_success": "2026-12-06 00:00:21",
         "count": 25,
         "error": null,
         "optional": false
       },
       "cointelegraph": {
         "ok": true,
-        "last_success": "2026-12-05 23:30:20",
+        "last_success": "2026-12-06 00:00:21",
         "count": 30,
         "error": null,
         "optional": false
       },
       "theblock": {
         "ok": true,
-        "last_success": "2026-12-05 23:30:20",
+        "last_success": "2026-12-06 00:00:21",
         "count": 20,
         "error": null,
         "optional": false
@@ -259,7 +264,7 @@
     "collector": {
       "state": "OK",
       "mode": "shared(event_feeds)",
-      "last_success": "2026-12-05 23:30:20",
+      "last_success": "2026-12-06 00:00:21",
       "error": null
     },
     "extractor": {
