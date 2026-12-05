@@ -26,7 +26,19 @@
   "max_drawdown_pct": 25.84,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "롱",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-06 06:55:00",
+    "signal_close": 60160000,
+    "stop": 59906036,
+    "t1": 60400000,
+    "qty": 0.0148,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-06",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3773
   },
-  "last_bar_time": "2026-12-06 06:50:00",
-  "last_price": 60202000,
+  "last_bar_time": "2026-12-06 06:55:00",
+  "last_price": 60160000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-06 06:55:24",
+  "updated_at": "2026-12-06 07:00:23",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,38 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 1,
+  "open_risk_won": 3773,
+  "open_risk_pct": 0.5,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-06 06:55:00",
+      "signal_close": 60160000,
+      "stop": 59906036,
+      "t1": 60400000,
+      "qty": 0.0148,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3773,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 60202000,
-    "ETH": 1845000,
-    "SOL": 78850.0,
-    "XRP": 1021.0
+    "BTC": 60160000,
+    "ETH": 1846000,
+    "SOL": 78900.0,
+    "XRP": 1023.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-06 06:50:00",
-    "ETH": "2026-12-06 06:50:00",
-    "SOL": "2026-12-06 06:50:00",
-    "XRP": "2026-12-06 06:50:00"
+    "BTC": "2026-12-06 06:55:00",
+    "ETH": "2026-12-06 06:55:00",
+    "SOL": "2026-12-06 06:55:00",
+    "XRP": "2026-12-06 06:55:00"
   },
   "independent_clusters": 147,
   "stop_decomp": {
