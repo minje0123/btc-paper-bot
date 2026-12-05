@@ -39,9 +39,16 @@
       "max_drawdown_pct": 7.69,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 13:45:00",
+        "stop": 61609789.5,
+        "t1": 60500000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 13:40:00",
+      "last_bar_time": "2026-12-05 13:45:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -3053,
@@ -65,7 +72,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 13:40:00",
+      "last_bar_time": "2026-12-05 13:45:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -4658,
@@ -87,9 +94,16 @@
       "max_drawdown_pct": 24.26,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "A",
+        "signal_time": "2026-12-05 13:45:00",
+        "stop": 1014.507,
+        "t1": 990.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 13:40:00",
+      "last_bar_time": "2026-12-05 13:45:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 7277,
@@ -111,9 +125,16 @@
       "max_drawdown_pct": 16.16,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "숏",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-05 13:45:00",
+        "stop": 79189.575,
+        "t1": 77650.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-05 13:40:00",
+      "last_bar_time": "2026-12-05 13:45:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -4724,
@@ -122,7 +143,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 13:45:26",
+  "updated_at": "2026-12-05 13:50:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 266,
@@ -323,7 +344,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 332,
+    "signals": 335,
     "blocked": 6,
     "blocked_base_closed": 4,
     "blocked_base_sumR": -0.074,
