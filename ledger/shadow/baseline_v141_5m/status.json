@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 15:25:00",
+      "last_bar_time": "2026-12-05 15:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -8552,
@@ -53,14 +53,14 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 862070,
-      "equity": 860136,
+      "equity": 857541,
       "realized_pnl": -137930,
       "withdrawn_total": 0,
       "trades_count": 78,
       "win_rate": 42.3,
       "avg_R": -0.331,
       "sum_R": -25.836,
-      "max_drawdown_pct": 14.33,
+      "max_drawdown_pct": 14.59,
       "has_position": true,
       "position": {
         "id": "202612051525L",
@@ -79,13 +79,13 @@
         "risk_money": 4310,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 1942000,
-        "unrealized_pnl": -1934,
+        "last_price": 1936000,
+        "unrealized_pnl": -4528,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 15:25:00",
+      "last_bar_time": "2026-12-05 15:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -4353,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 15:25:00",
+      "last_bar_time": "2026-12-05 15:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": 7482,
@@ -133,7 +133,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-05 15:25:00",
+      "last_bar_time": "2026-12-05 15:30:00",
       "today": {
         "date": "2026-12-05",
         "realized_pnl": -10375,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-05 15:30:25",
+  "updated_at": "2026-12-05 15:35:24",
   "independent_clusters": 274,
   "stop_decomp": {
     "plan_R": -1.0,
