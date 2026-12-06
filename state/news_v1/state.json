@@ -509,12 +509,12 @@
   },
   "b41344e9a815": {
    "status": "queued",
-   "fails": 1
+   "fails": 2
   }
  },
  "extractor": {
   "queue": 1,
-  "last_attempt": "2026-12-07 02:30:20",
+  "last_attempt": "2026-12-07 02:35:20",
   "state": "FAIL",
   "last_error": "TimeoutError: The read operation timed out",
   "backoff_until": "2026-12-06 01:15:20",
