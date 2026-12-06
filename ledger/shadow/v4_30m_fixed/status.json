@@ -44,7 +44,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:30:00",
+      "last_bar_time": "2026-12-06 21:00:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -11627,
@@ -56,7 +56,7 @@
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
       "balance": 1011574,
-      "equity": 1012425,
+      "equity": 1008328,
       "realized_pnl": 11574,
       "withdrawn_total": 0,
       "trades_count": 17,
@@ -82,13 +82,13 @@
         "risk_money": 5058,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 1933000,
-        "unrealized_pnl": 851,
+        "last_price": 1950000,
+        "unrealized_pnl": -3246,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:30:00",
+      "last_bar_time": "2026-12-06 21:00:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 7054,
@@ -112,7 +112,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:30:00",
+      "last_bar_time": "2026-12-06 21:00:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -13493,
@@ -136,7 +136,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:30:00",
+      "last_bar_time": "2026-12-06 21:00:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 56,
@@ -145,7 +145,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 21:25:24",
+  "updated_at": "2026-12-06 21:30:25",
   "timeframe": 30,
   "pair_group": "v4_30m",
   "pair_role": "A",
