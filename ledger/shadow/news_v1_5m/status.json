@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:50:00",
+      "last_bar_time": "2026-12-06 20:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -34857,
@@ -65,7 +65,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:50:00",
+      "last_bar_time": "2026-12-06 20:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 16229,
@@ -89,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:50:00",
+      "last_bar_time": "2026-12-06 20:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -10412,
@@ -101,14 +101,14 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 826419,
-      "equity": 824303,
+      "equity": 822621,
       "realized_pnl": -173581,
       "withdrawn_total": 0,
       "trades_count": 113,
       "win_rate": 40.7,
       "avg_R": -0.322,
       "sum_R": -36.33,
-      "max_drawdown_pct": 17.85,
+      "max_drawdown_pct": 17.89,
       "has_position": true,
       "position": {
         "id": "202612062030L",
@@ -127,13 +127,13 @@
         "risk_money": 4132,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 82700,
-        "unrealized_pnl": -2115,
+        "last_price": 82500,
+        "unrealized_pnl": -3798,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 20:50:00",
+      "last_bar_time": "2026-12-06 20:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -1233,
@@ -142,7 +142,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 20:55:24",
+  "updated_at": "2026-12-06 21:00:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 310,
