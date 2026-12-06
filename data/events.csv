@@ -41,3 +41,7 @@ time_kst,name,importance,coins,before_min,after_min,added_at,source
 2026-12-04 03:15,[돌발] 해킹/익스플로잇 (BTC): ‘No need to panic’: CZ  Saylor and crypto leaders,medium,BTC,0,120,2026-12-04 03:10:20,https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700
 2026-12-05 04:50,[돌발] 대규모 청산 (BTC): Bitcoin falls under $49 000 for the first time sin,medium,BTC,0,90,2026-12-05 04:45:21,https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679
 2026-12-05 23:35,[돌발] SEC·규제 조치 (ALL): FinCEN delays U.S. transfer ban on crypto exchange,medium,ALL,0,120,2026-12-05 23:30:20,https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns
+2026-12-10 04:00,[일정] FOMC Economic Projections · FOMC Statement · Federal Funds Rate (USD),high,ALL,,,2026-12-06 15:00:21,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-10 04:30,[일정] FOMC Press Conference (USD),high,ALL,,,2026-12-06 15:00:21,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-10 22:30,[일정] CPI m/m · CPI y/y · Core CPI m/m · Core CPI y/y (USD),high,ALL,,,2026-12-06 15:00:21,https://nfs.faireconomy.media/ff_calendar_thisweek.json
+2026-12-12 04:00,[일정] FOMC Member Waller Speaks (USD),medium,ALL,,,2026-12-06 15:00:21,https://nfs.faireconomy.media/ff_calendar_thisweek.json
