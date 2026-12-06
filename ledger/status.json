@@ -17,9 +17,9 @@
   "total_value": 744140,
   "principal_recovered": false,
   "principal_recovered_pct": 0.0,
-  "equity": 741506,
+  "equity": 744721,
   "realized_pnl": -255860,
-  "unrealized_pnl": -2634,
+  "unrealized_pnl": 581,
   "trades_count": 200,
   "win_rate": 42.5,
   "avg_R": -0.275,
@@ -44,11 +44,23 @@
     "risk_money": 3743,
     "t1_done": false,
     "realized_part": 0,
-    "last_price": 80850.0,
-    "unrealized_pnl": -2634,
+    "last_price": 81400.0,
+    "unrealized_pnl": 581,
     "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
   },
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "롱",
+    "setup": "구간",
+    "grade": "B",
+    "signal_time": "2026-12-06 14:20:00",
+    "signal_close": 60825000,
+    "stop": 60541714,
+    "t1": 61225000,
+    "qty": 0.0131,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-06",
@@ -69,11 +81,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3721
   },
-  "last_bar_time": "2026-12-06 14:15:00",
-  "last_price": 60644000,
+  "last_bar_time": "2026-12-06 14:20:00",
+  "last_price": 60825000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-06 14:20:23",
+  "updated_at": "2026-12-06 14:25:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -83,9 +95,9 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 1,
-  "open_risk_won": 3743,
-  "open_risk_pct": 0.503,
+  "open_positions_count": 3,
+  "open_risk_won": 11184,
+  "open_risk_pct": 1.503,
   "positions": [
     {
       "market": "KRW-SOL",
@@ -106,24 +118,55 @@
       "risk_money": 3743,
       "t1_done": false,
       "realized_part": 0,
-      "last_price": 80850.0,
-      "unrealized_pnl": -2634,
+      "last_price": 81400.0,
+      "unrealized_pnl": 581,
       "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)",
       "pending_close": null
     }
   ],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "B",
+      "signal_time": "2026-12-06 14:20:00",
+      "signal_close": 60825000,
+      "stop": 60541714,
+      "t1": 61225000,
+      "qty": 0.0131,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3721,
+      "risk_cut": false
+    },
+    {
+      "market": "KRW-ETH",
+      "coin": "ETH",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "A",
+      "signal_time": "2026-12-06 14:20:00",
+      "signal_close": 1920000,
+      "stop": 1907046,
+      "t1": 1934000,
+      "qty": 0.2872,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3721,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 60644000,
-    "ETH": 1910000,
-    "SOL": 80850.0,
-    "XRP": 1022.0
+    "BTC": 60825000,
+    "ETH": 1920000,
+    "SOL": 81400.0,
+    "XRP": 1024.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-06 14:15:00",
-    "ETH": "2026-12-06 14:15:00",
-    "SOL": "2026-12-06 14:15:00",
-    "XRP": "2026-12-06 14:15:00"
+    "BTC": "2026-12-06 14:20:00",
+    "ETH": "2026-12-06 14:20:00",
+    "SOL": "2026-12-06 14:20:00",
+    "XRP": "2026-12-06 14:20:00"
   },
   "independent_clusters": 155,
   "stop_decomp": {
