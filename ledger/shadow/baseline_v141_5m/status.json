@@ -20,10 +20,10 @@
     "dayLossP": 100,
     "maxConsec": 1000
   },
-  "trades_count": 392,
-  "win_rate": 41.1,
-  "avg_R": -0.315,
-  "sum_R": -123.548,
+  "trades_count": 393,
+  "win_rate": 41.0,
+  "avg_R": -0.316,
+  "sum_R": -124.309,
   "coins": {
     "BTC": {
       "market": "KRW-BTC",
@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-07 01:25:00",
+      "last_bar_time": "2026-12-07 01:30:00",
       "today": {
         "date": "2026-12-07",
         "realized_pnl": 4575,
@@ -52,43 +52,23 @@
     "ETH": {
       "market": "KRW-ETH",
       "initial_capital": 1000000.0,
-      "balance": 873815,
-      "equity": 871812,
-      "realized_pnl": -126185,
+      "balance": 870903,
+      "equity": 870903,
+      "realized_pnl": -129097,
       "withdrawn_total": 0,
-      "trades_count": 93,
-      "win_rate": 45.2,
-      "avg_R": -0.245,
-      "sum_R": -22.781,
+      "trades_count": 94,
+      "win_rate": 44.7,
+      "avg_R": -0.25,
+      "sum_R": -23.543,
       "max_drawdown_pct": 15.47,
-      "has_position": true,
-      "position": {
-        "id": "202612070125L",
-        "side": "롱",
-        "setup": "B+",
-        "grade": "",
-        "entry_time": "2026-12-07 01:25:00",
-        "entry": 1995500,
-        "stop": 1985007,
-        "stop0": 1985007,
-        "t1": 2014990,
-        "next_target": null,
-        "qty": 0.3643,
-        "qty_open": 0.3643,
-        "leverage": 0.83,
-        "risk_money": 4369,
-        "t1_done": false,
-        "realized_part": 0,
-        "last_price": 1991000,
-        "unrealized_pnl": -2003,
-        "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
-      },
+      "has_position": false,
+      "position": null,
       "pending_entry": null,
-      "pending_close": "돌파 실패",
-      "last_bar_time": "2026-12-07 01:25:00",
+      "pending_close": null,
+      "last_bar_time": "2026-12-07 01:30:00",
       "today": {
         "date": "2026-12-07",
-        "realized_pnl": 7123,
+        "realized_pnl": 4212,
         "no_new_entries": false,
         "reason": null
       }
@@ -109,7 +89,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-07 01:25:00",
+      "last_bar_time": "2026-12-07 01:30:00",
       "today": {
         "date": "2026-12-07",
         "realized_pnl": 3633,
@@ -133,7 +113,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-07 01:25:00",
+      "last_bar_time": "2026-12-07 01:30:00",
       "today": {
         "date": "2026-12-07",
         "realized_pnl": 10240,
@@ -142,8 +122,8 @@
       }
     }
   },
-  "updated_at": "2026-12-07 01:30:24",
-  "independent_clusters": 319,
+  "updated_at": "2026-12-07 01:35:26",
+  "independent_clusters": 320,
   "stop_decomp": {
     "plan_R": -1.0,
     "gap_R": -0.0009,
