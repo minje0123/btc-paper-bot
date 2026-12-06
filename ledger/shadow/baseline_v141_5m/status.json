@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 11:20:00",
+      "last_bar_time": "2026-12-06 11:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -13704,
@@ -72,7 +72,7 @@
         "stop": 1861500,
         "stop0": 1851074,
         "t1": 1874000,
-        "next_target": 1895000,
+        "next_target": 1889000,
         "qty": 0.4402,
         "qty_open": 0.2201,
         "leverage": 0.94,
@@ -85,7 +85,7 @@
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 11:20:00",
+      "last_bar_time": "2026-12-06 11:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 15610,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 11:20:00",
+      "last_bar_time": "2026-12-06 11:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -5175,
@@ -121,7 +121,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 827963,
-      "equity": 834460,
+      "equity": 834651,
       "realized_pnl": -172037,
       "withdrawn_total": 0,
       "trades_count": 109,
@@ -147,13 +147,13 @@
         "risk_money": 4126,
         "t1_done": true,
         "realized_part": 2749,
-        "last_price": 81850,
-        "unrealized_pnl": 6497,
+        "last_price": 81900,
+        "unrealized_pnl": 6688,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 11:20:00",
+      "last_bar_time": "2026-12-06 11:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 312,
@@ -162,7 +162,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 11:25:24",
+  "updated_at": "2026-12-06 11:30:24",
   "independent_clusters": 302,
   "stop_decomp": {
     "plan_R": -1.0,
