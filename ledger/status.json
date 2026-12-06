@@ -26,7 +26,19 @@
   "max_drawdown_pct": 25.84,
   "has_position": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+    "market": "KRW-BTC",
+    "coin": "BTC",
+    "side": "롱",
+    "setup": "구간",
+    "grade": "A",
+    "signal_time": "2026-12-06 13:15:00",
+    "signal_close": 61204000,
+    "stop": 60878546,
+    "t1": 61600000,
+    "qty": 0.0116,
+    "note": "다음 봉 시가에 진입 예정"
+  },
   "pending_close": null,
   "today": {
     "date": "2026-12-06",
@@ -47,11 +59,11 @@
     "next_size_mode": "보통",
     "next_risk_won": 3791
   },
-  "last_bar_time": "2026-12-06 13:10:00",
-  "last_price": 60945000,
+  "last_bar_time": "2026-12-06 13:15:00",
+  "last_price": 61204000,
   "data_source": "upbit",
   "data_source_this_run": "upbit",
-  "updated_at": "2026-12-06 13:15:24",
+  "updated_at": "2026-12-06 13:20:24",
   "warnings": [],
   "markets": [
     "BTC",
@@ -61,22 +73,53 @@
   ],
   "max_open_positions": 4,
   "max_open_risk_pct": 0.0,
-  "open_positions_count": 0,
-  "open_risk_won": 0,
-  "open_risk_pct": 0.0,
+  "open_positions_count": 2,
+  "open_risk_won": 7581,
+  "open_risk_pct": 1.0,
   "positions": [],
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "market": "KRW-BTC",
+      "coin": "BTC",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "A",
+      "signal_time": "2026-12-06 13:15:00",
+      "signal_close": 61204000,
+      "stop": 60878546,
+      "t1": 61600000,
+      "qty": 0.0116,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3791,
+      "risk_cut": false
+    },
+    {
+      "market": "KRW-SOL",
+      "coin": "SOL",
+      "side": "롱",
+      "setup": "구간",
+      "grade": "A",
+      "signal_time": "2026-12-06 13:15:00",
+      "signal_close": 81700.0,
+      "stop": 81259.35,
+      "t1": 82600.0,
+      "qty": 8.6024,
+      "note": "다음 봉 시가에 진입 예정",
+      "risk_money": 3791,
+      "risk_cut": false
+    }
+  ],
   "last_prices": {
-    "BTC": 60945000,
-    "ETH": 1921000,
-    "SOL": 81300.0,
-    "XRP": 1025.0
+    "BTC": 61204000,
+    "ETH": 1925000,
+    "SOL": 81700.0,
+    "XRP": 1030.0
   },
   "last_bar_times": {
-    "BTC": "2026-12-06 13:10:00",
-    "ETH": "2026-12-06 13:10:00",
-    "SOL": "2026-12-06 13:10:00",
-    "XRP": "2026-12-06 13:10:00"
+    "BTC": "2026-12-06 13:15:00",
+    "ETH": "2026-12-06 13:15:00",
+    "SOL": "2026-12-06 13:15:00",
+    "XRP": "2026-12-06 13:15:00"
   },
   "independent_clusters": 153,
   "stop_decomp": {
