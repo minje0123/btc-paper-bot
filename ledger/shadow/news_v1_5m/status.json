@@ -41,7 +41,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 16:20:00",
+      "last_bar_time": "2026-12-06 16:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -30144,
@@ -63,9 +63,16 @@
       "max_drawdown_pct": 15.47,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-06 16:25:00",
+        "stop": 1907135.955,
+        "t1": 1922000.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-06 16:20:00",
+      "last_bar_time": "2026-12-06 16:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 16189,
@@ -89,7 +96,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 16:20:00",
+      "last_bar_time": "2026-12-06 16:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -10390,
@@ -111,9 +118,16 @@
       "max_drawdown_pct": 17.83,
       "has_position": false,
       "position": null,
-      "pending_entry": null,
+      "pending_entry": {
+        "side": "롱",
+        "setup": "구간",
+        "grade": "B",
+        "signal_time": "2026-12-06 16:25:00",
+        "stop": 80559.70000000001,
+        "t1": 81400.0
+      },
       "pending_close": null,
-      "last_bar_time": "2026-12-06 16:20:00",
+      "last_bar_time": "2026-12-06 16:25:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -4353,
@@ -122,7 +136,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 16:25:25",
+  "updated_at": "2026-12-06 16:30:25",
   "events_source": "news_v1",
   "blocked_signals": 6,
   "independent_clusters": 305,
@@ -323,7 +337,7 @@
     ]
   },
   "filter_summary": {
-    "signals": 381,
+    "signals": 383,
     "blocked": 6,
     "blocked_base_closed": 4,
     "blocked_base_sumR": -0.074,
