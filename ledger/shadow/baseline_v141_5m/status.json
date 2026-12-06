@@ -29,14 +29,14 @@
       "market": "KRW-BTC",
       "initial_capital": 1000000.0,
       "balance": 942419,
-      "equity": 943903,
+      "equity": 939763,
       "realized_pnl": -57581,
       "withdrawn_total": 0,
       "trades_count": 71,
       "win_rate": 40.8,
       "avg_R": -0.166,
       "sum_R": -11.79,
-      "max_drawdown_pct": 7.1,
+      "max_drawdown_pct": 7.37,
       "has_position": true,
       "position": {
         "id": "202612061345L",
@@ -55,13 +55,13 @@
         "risk_money": 4712,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 61125000,
-        "unrealized_pnl": 1484,
+        "last_price": 60825000,
+        "unrealized_pnl": -2656,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 13:50:00",
+      "last_bar_time": "2026-12-06 13:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -19338,
@@ -85,7 +85,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 13:50:00",
+      "last_bar_time": "2026-12-06 13:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 21250,
@@ -109,7 +109,7 @@
       "position": null,
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 13:50:00",
+      "last_bar_time": "2026-12-06 13:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": -10226,
@@ -121,7 +121,7 @@
       "market": "KRW-SOL",
       "initial_capital": 1000000.0,
       "balance": 828091,
-      "equity": 829380,
+      "equity": 826147,
       "realized_pnl": -171909,
       "withdrawn_total": 0,
       "trades_count": 111,
@@ -147,13 +147,13 @@
         "risk_money": 4140,
         "t1_done": false,
         "realized_part": 0,
-        "last_price": 81500,
-        "unrealized_pnl": 1289,
+        "last_price": 81000,
+        "unrealized_pnl": -1944,
         "note": "미실현손익 = (현재가−진입가)×남은 수량 − 진입 수수료 (청산 수수료 미포함)"
       },
       "pending_entry": null,
       "pending_close": null,
-      "last_bar_time": "2026-12-06 13:50:00",
+      "last_bar_time": "2026-12-06 13:55:00",
       "today": {
         "date": "2026-12-06",
         "realized_pnl": 440,
@@ -162,7 +162,7 @@
       }
     }
   },
-  "updated_at": "2026-12-06 13:55:25",
+  "updated_at": "2026-12-06 14:00:24",
   "independent_clusters": 306,
   "stop_decomp": {
     "plan_R": -1.0,
