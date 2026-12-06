@@ -508,13 +508,13 @@
    "fails": 3
   },
   "b41344e9a815": {
-   "status": "queued",
-   "fails": 2
+   "status": "failed",
+   "fails": 3
   }
  },
  "extractor": {
-  "queue": 1,
-  "last_attempt": "2026-12-07 02:35:20",
+  "queue": 0,
+  "last_attempt": "2026-12-07 02:40:21",
   "state": "FAIL",
   "last_error": "TimeoutError: The read operation timed out",
   "backoff_until": "2026-12-06 01:15:20",
@@ -572,11 +572,11 @@
    }
   }
  },
- "elapsed_s": 15.06,
+ "elapsed_s": 15.09,
  "note": "news_v1 기록 전용 파이프라인 상태(봇이 갱신). 본 장부·baseline·v4 뉴스 정책과 무관. collector=뉴스 수집기, extractor=Gemini 사실 추출 — 두 실패는 따로 기록.",
  "last_decision": {
-  "decided_at": "2026-12-06 01:50:20",
-  "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+  "decided_at": "2026-12-07 02:40:21",
+  "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
   "decision": "EXTRACTOR_FAILED",
   "rows": null,
   "targets": null,
